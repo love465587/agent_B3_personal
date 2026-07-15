@@ -1,0 +1,14 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Read docs/中文文档.txt",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "docs/中文文档.txt",
+        "max_chars": 2000
+      }
+    }
+  ]
+}

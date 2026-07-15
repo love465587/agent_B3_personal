@@ -1,0 +1,21 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. 搜索包含“文件”的文档，找到相关结果\n2. 读取第一个匹配的文件内容",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "local_file_search",
+      "args": {
+        "query": "文件",
+        "top_k": 1
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "file_reader",
+      "args": {
+        "path": "result_path"
+      }
+    }
+  ]
+}

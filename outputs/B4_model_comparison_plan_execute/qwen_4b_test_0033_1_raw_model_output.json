@@ -1,0 +1,52 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Search for all .yaml files in the data directory\\n2. Read each .yaml file to get their contents\\n3. Compare the files and generate a difference report\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"\", \"root_dir\": \"\", \"file_types\": [\"yaml\"], \"top_k\": 100}},\n    {\"id\": \"call_002\", \"name\": \"file_reader\", \"args\": {\"path\": \"result_path_1\", \"max_chars\": 2000}},\n    {\"id\": \"call_003\", \"name\": \"file_reader\", \"args\": {\"path\": \"result_path_2\", \"max_chars\": 2000}},\n    {\"id\": \"call_004\", \"name\": \"file_reader\", \"args\": {\"path\": \"result_path_3\", \"max_chars\": 2000}}\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Search for all .yaml files in the data directory\n2. Read each .yaml file to get their contents\n3. Compare the files and generate a difference report",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "",
+          "root_dir": "",
+          "file_types": [
+            "yaml"
+          ],
+          "top_k": 100
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "file_reader",
+        "args": {
+          "path": "result_path_1",
+          "max_chars": 2000
+        }
+      },
+      {
+        "id": "call_003",
+        "name": "file_reader",
+        "args": {
+          "path": "result_path_2",
+          "max_chars": 2000
+        }
+      },
+      {
+        "id": "call_004",
+        "name": "file_reader",
+        "args": {
+          "path": "result_path_3",
+          "max_chars": 2000
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:28:51+08:00"
+}

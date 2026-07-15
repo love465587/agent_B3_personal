@@ -1,0 +1,25 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"\",\"tool_calls\":[{\"id\":\"call_001\",\"name\":\"table_analyzer\",\"args\":{\"path\":\"sales_data.csv\",\"max_rows_preview\":10,\"describe\":true}}]}\n",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "table_analyzer",
+        "args": {
+          "path": "sales_data.csv",
+          "max_rows_preview": 10,
+          "describe": true
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:14:57+08:00"
+}

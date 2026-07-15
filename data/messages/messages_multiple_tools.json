@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "You are a local tool-using agent. If tools are needed, you may call multiple tools in the same response when they are independent and can be executed in parallel. Each tool call must have a unique id."
+  },
+  {
+    "role": "user",
+    "content": "请帮我完成以下两个任务：\n1. 读取 docs/agent_intro.txt 文件内容\n2. 计算 23 * 17 + 9 的结果\n\n请同时调用这两个工具，然后基于结果给出回答。"
+  }
+]

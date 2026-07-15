@@ -1,0 +1,53 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "```json\n{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"read_config\",\n      \"name\": \"file_reader\",\n      \"args\": {\n        \"path\": \"./config/config.txt\",\n        \"max_chars\": 500\n      }\n    },\n    {\n      \"id\": \"calculate_parameter\",\n      \"name\": \"calculator\",\n      \"args\": {\n        \"expression\": \"parameter_value = config['param1'] + config['param2'] - config['param3'] / config['param4']\"\n      }\n    },\n    {\n      \"id\": \"search_documents\",\n      \"name\": \"local_file_search\",\n      \"args\": {\n        \"query\": \"execution plan\",\n        \"root_dir\": \"docs/\",\n        \"file_types\": [\"md\", \"txt\"],\n        \"top_k\": 5\n      }\n    },\n    {\n      \"id\": \"generate_plan\",\n      \"name\": \"table_analyzer\",\n      \"args\": {\n        \"path\": \"docs/exec_plan.csv\",\n        \"max_rows_preview\": 10,\n        \"describe\": true\n      }\n    }\n  ]\n}\n```",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "read_config",
+        "name": "file_reader",
+        "args": {
+          "path": "./config/config.txt",
+          "max_chars": 500
+        }
+      },
+      {
+        "id": "calculate_parameter",
+        "name": "calculator",
+        "args": {
+          "expression": "parameter_value = config['param1'] + config['param2'] - config['param3'] / config['param4']"
+        }
+      },
+      {
+        "id": "search_documents",
+        "name": "local_file_search",
+        "args": {
+          "query": "execution plan",
+          "root_dir": "docs/",
+          "file_types": [
+            "md",
+            "txt"
+          ],
+          "top_k": 5
+        }
+      },
+      {
+        "id": "generate_plan",
+        "name": "table_analyzer",
+        "args": {
+          "path": "docs/exec_plan.csv",
+          "max_rows_preview": 10,
+          "describe": true
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:21:26+08:00"
+}

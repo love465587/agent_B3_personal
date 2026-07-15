@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "memory_id": "mem_conversation_conv_1783841032157",
+  "memory_type": "conversation",
+  "conversation_id": "conv_1783841032157",
+  "title": "Conversation conv_1783841032157",
+  "summary": "1+1=2",
+  "path": "conversations/conv_1783841032157.md",
+  "index_path": "memory_index.json",
+  "created_at": "2026-07-12T15:23:27+08:00",
+  "updated_at": "2026-07-12T15:23:54+08:00",
+  "source_paths": {
+    "messages": "/root/siton-tmp/assignment_B/agent/outputs/api_agent/conv_1783841032157/messages.json",
+    "trace": "/root/siton-tmp/assignment_B/agent/outputs/api_agent/conv_1783841032157/trace.json",
+    "answer": "/root/siton-tmp/assignment_B/agent/outputs/api_agent/conv_1783841032157/final_answer.md"
+  }
+}

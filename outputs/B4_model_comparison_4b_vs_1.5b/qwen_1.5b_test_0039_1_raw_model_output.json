@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "好的，我将为您计算表达式：23 * 17 + 9。请稍等片刻。\n\n```json\n{\n  \"content\": \"544\",\n  \"tool_calls\": []\n}\n```\n\n计算结果是544。",
+  "parsed_candidate": {
+    "content": "544",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:21:57+08:00"
+}

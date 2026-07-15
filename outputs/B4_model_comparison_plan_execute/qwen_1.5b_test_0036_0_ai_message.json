@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\\n1. Perform a local file search for documents related to React.\\n2. Read the first document found.",
+  "tool_calls": []
+}

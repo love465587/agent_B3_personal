@@ -1,0 +1,4 @@
+{"timestamp": "2026-07-14T10:25:30+08:00", "conversation_id": "conv_001", "execution_mode": "integrated", "status": "success", "llm_mode": "prompt_json", "tool_rounds_used": 2, "llm_call_count": 5, "elapsed_ms": 148581.325}
+{"timestamp": "2026-07-14T13:18:08+08:00", "conversation_id": "conv_001", "execution_mode": "integrated", "status": "success", "llm_mode": "prompt_json", "tool_rounds_used": 2, "llm_call_count": 6, "elapsed_ms": 298867.479}
+{"timestamp": "2026-07-14T13:23:36+08:00", "conversation_id": "conv_001", "execution_mode": "integrated", "status": "success", "llm_mode": "prompt_json", "tool_rounds_used": 3, "llm_call_count": 7, "elapsed_ms": 197672.138}
+{"timestamp": "2026-07-14T13:24:29+08:00", "conversation_id": "conv_001", "execution_mode": "integrated", "status": "max_turns_exceeded", "llm_mode": "prompt_json", "tool_rounds_used": 3, "llm_call_count": 9, "elapsed_ms": 43625.535}

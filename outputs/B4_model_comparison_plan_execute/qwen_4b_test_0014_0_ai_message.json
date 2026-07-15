@@ -1,0 +1,14 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. 读取 README.md 文件",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "README.md",
+        "max_chars": 2000
+      }
+    }
+  ]
+}

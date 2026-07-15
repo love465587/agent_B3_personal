@@ -1,0 +1,41 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Search for all .yaml configuration files.\\n2. Compare each YAML file with another known good version.\\n3. Generate a report summarizing differences.\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"*.yaml\", \"root_dir\": \"/path/to/config/directory\", \"file_types\": [\"yaml\"]}},\n    {\"id\": \"call_002\", \"name\": \"yaml_diff_tool\", \"args\": {\"files\": \"all_yaml_files\"}},\n    {\"id\": \"call_003\", \"name\": \"report_generator\", \"args\": {\"diffs\": \"yaml_differences_report\"}}\n  ]\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Search for all .yaml configuration files.\n2. Compare each YAML file with another known good version.\n3. Generate a report summarizing differences.",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "*.yaml",
+          "root_dir": "/path/to/config/directory",
+          "file_types": [
+            "yaml"
+          ]
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "yaml_diff_tool",
+        "args": {
+          "files": "all_yaml_files"
+        }
+      },
+      {
+        "id": "call_003",
+        "name": "report_generator",
+        "args": {
+          "diffs": "yaml_differences_report"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:44:02+08:00"
+}

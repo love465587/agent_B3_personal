@@ -1,0 +1,27 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. 读取 docs/agent_intro.txt 文件\n2. 搜索包含 'tool' 的内容",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "docs/agent_intro.txt",
+        "max_chars": 2000
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "local_file_search",
+      "args": {
+        "query": "tool",
+        "root_dir": "docs",
+        "file_types": [
+          "txt",
+          "md"
+        ],
+        "top_k": 10
+      }
+    }
+  ]
+}

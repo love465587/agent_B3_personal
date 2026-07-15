@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"文件内容：\\n\\n这是一个示例文档，用于介绍如何使用这个工具。\\n\\n请注意，这里只包含文件的前几行作为示例。\",\n  \"tool_calls\": []\n}",
+  "parsed_candidate": {
+    "content": "文件内容：\n\n这是一个示例文档，用于介绍如何使用这个工具。\n\n请注意，这里只包含文件的前几行作为示例。",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:18:32+08:00"
+}

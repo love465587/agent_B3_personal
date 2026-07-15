@@ -1,0 +1,216 @@
+settings:
+  data_root: ../data
+
+toolsets:
+  basic_tools:
+    - calculator
+    - file_reader
+    - local_file_search
+    - table_analyzer
+    - format_converter
+  search_tools:
+    - local_file_search
+  all_tools:
+    - calculator
+    - file_reader
+    - local_file_search
+    - table_analyzer
+    - format_converter
+    - code_executor
+    - file_reader_and_converter
+    - search_and_summarize
+  advanced_tools:
+    - code_executor
+    - file_reader_and_converter
+    - search_and_summarize
+
+tools:
+  
+
+  file_reader:
+    module: skills.file_reader
+    function: file_reader
+    description: "Read content from a local text or markdown file. Returns the file content up to max_chars."
+    parameters:
+      path:
+        type: string
+        description: "Path to the file to read, relative to data_root"
+      max_chars:
+        type: integer
+        description: "Maximum number of characters to read from the file (default: 2000)"
+    required: ["path"]
+    returns:
+      content:
+        type: string
+        description: "The file content"
+      path:
+        type: string
+        description: "Absolute path of the file read"
+
+  local_file_search:
+    module: skills.local_file_search
+    function: local_file_search
+    description: "Search for files in a local directory. Returns file paths, matching snippets, and relevance scores."
+    parameters:
+      query:
+        type: string
+        description: "The search query string"
+      directory:
+        type: string
+        description: "Directory to search in, relative to data_root (default: docs)"
+      max_results:
+        type: integer
+        description: "Maximum number of results to return (default: 10)"
+    required: ["query"]
+    returns:
+      results:
+        type: array
+        description: "List of search results with file path, snippet, and score"
+      total_found:
+        type: integer
+        description: "Total number of matching files found"
+
+  table_analyzer:
+    module: skills.table_analyzer
+    function: table_analyzer
+    description: "Analyze a CSV or TSV file. Returns basic information and statistical summary of the table."
+    parameters:
+      path:
+        type: string
+        description: "Path to the CSV/TSV file, relative to data_root"
+      delimiter:
+        type: string
+        description: "Delimiter used in the file (default: comma for CSV, tab for TSV)"
+      max_rows:
+        type: integer
+        description: "Maximum rows to process for statistics (default: 1000)"
+    required: ["path"]
+    returns:
+      columns:
+        type: array
+        description: "List of column names"
+      row_count:
+        type: integer
+        description: "Total number of rows in the table"
+      summary:
+        type: object
+        description: "Statistical summary for each column"
+
+  format_converter:
+    module: skills.format_converter
+    function: format_converter
+    description: "Convert text content to markdown or JSON format and save to a file."
+    parameters:
+      content:
+        type: string
+        description: "The content to convert"
+      input_format:
+        type: string
+        description: "Input format: 'text', 'json', or 'markdown' (default: text)"
+      output_format:
+        type: string
+        description: "Output format: 'markdown' or 'json' (default: markdown)"
+      output_filename:
+        type: string
+        description: "Output filename (without extension), will be saved to data_root"
+    required: ["content"]
+    returns:
+      output_path:
+        type: string
+        description: "Path to the saved output file"
+      output_format:
+        type: string
+        description: "Output format used"
+
+  code_executor:
+    module: skills.code_executor
+    function: code_executor
+    description: "Execute a Python code snippet in a restricted AST-whitelist sandbox. Supports arithmetic, data structures, loops, conditions. Forbidden: import, file IO, eval/exec, dunder access, function/class definitions. Execution is timeout-bounded."
+    parameters:
+      code:
+        type: string
+        description: "The Python code snippet to execute"
+      timeout_seconds:
+        type: number
+        description: "Execution timeout in seconds (0.1-30, default 5)"
+      max_output_chars:
+        type: integer
+        description: "Maximum output characters (1-100000, default 10000)"
+    required: ["code"]
+    returns:
+      stdout:
+        type: string
+        description: "Captured print output from the sandbox"
+      result:
+        type: object
+        description: "Value of the last bare expression (if any)"
+      executed:
+        type: boolean
+        description: "Whether the code executed successfully"
+
+  file_reader_and_converter:
+    module: skills.composite_skills
+    function: file_reader_and_converter
+    description: "Composite skill: read a local txt/md file then convert its content to markdown or json. Workflow: file_reader -> format_converter."
+    parameters:
+      path:
+        type: string
+        description: "Path to the source file, relative to data_root"
+      target_format:
+        type: string
+        description: "Target format: 'markdown' or 'json' (default markdown)"
+      max_chars:
+        type: integer
+        description: "Maximum characters to read from the file (default 2000)"
+      output_filename:
+        type: string
+        description: "Output filename (optional)"
+    required: ["path"]
+    returns:
+      source:
+        type: string
+        description: "Relative path of the source file"
+      formatted_text:
+        type: string
+        description: "Converted text"
+      generated_file_path:
+        type: string
+        description: "Path to the generated output file"
+      steps:
+        type: array
+        description: "Ordered list of executed sub-skills"
+
+  search_and_summarize:
+    module: skills.composite_skills
+    function: search_and_summarize
+    description: "Composite skill: search local files by query then summarize results (pure-logic summary, no LLM). Workflow: local_file_search -> summarize."
+    parameters:
+      query:
+        type: string
+        description: "The search query string"
+      root_dir:
+        type: string
+        description: "Directory to search in, relative to data_root (default docs)"
+      top_k:
+        type: integer
+        description: "Maximum number of results to return (default 5)"
+      file_types:
+        type: array
+        description: "Optional list of file extensions to filter"
+    required: ["query"]
+    returns:
+      total_matches:
+        type: integer
+        description: "Total number of matching files"
+      top_files:
+        type: array
+        description: "Top-3 matching files with path and score"
+      summary:
+        type: string
+        description: "Merged snippets of all matches"
+      avg_score:
+        type: number
+        description: "Average relevance score of matches"
+      steps:
+        type: array
+        description: "Ordered list of executed sub-skills"

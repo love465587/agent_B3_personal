@@ -1,0 +1,47 @@
+{
+  "description": "工具绑定方式对比测试",
+  "test_cases": [
+    {
+      "description": "单个工具调用 - 读取文件",
+      "expected_tool_count": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a tool-using agent. Use tools when needed."
+        },
+        {
+          "role": "user",
+          "content": "请读取 docs/agent_intro.txt 文件内容"
+        }
+      ]
+    },
+    {
+      "description": "多个工具调用 - 读取文件 + 计算",
+      "expected_tool_count": 2,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a tool-using agent. Use tools when needed."
+        },
+        {
+          "role": "user",
+          "content": "请读取 docs/agent_intro.txt 文件内容，并计算 23 * 17 + 9 的结果"
+        }
+      ]
+    },
+    {
+      "description": "不需要工具 - 简单问答",
+      "expected_tool_count": 0,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant."
+        },
+        {
+          "role": "user",
+          "content": "你好，请介绍一下你自己"
+        }
+      ]
+    }
+  ]
+}

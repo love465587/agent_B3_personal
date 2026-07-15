@@ -1,0 +1,21 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. 搜索包含'ReAct'的文档\n2. 读取搜索结果中的第一个文档\n3. 总结ReAct的核心概念",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "local_file_search",
+      "args": {
+        "query": "ReAct",
+        "top_k": 5
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "file_reader",
+      "args": {
+        "path": "result_path"
+      }
+    }
+  ]
+}

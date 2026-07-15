@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "I'm sorry, but I cannot see any file attached to your message. Please upload the file so that I can analyze it for you.",
+  "parsed_candidate": {
+    "content": "I'm sorry, but I cannot see any file attached to your message. Please upload the file so that I can analyze it for you.",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:44:49+08:00"
+}

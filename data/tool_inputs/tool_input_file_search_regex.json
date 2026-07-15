@@ -1,0 +1,6 @@
+{
+  "query": "tool|skill",
+  "root_dir": "docs",
+  "use_regex": true,
+  "top_k": 5
+}

@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"\",\"tool_calls\":[]}\n",
+  "parsed_candidate": null,
+  "status": "error",
+  "error": {
+    "type": "ValueError",
+    "message": "AIMessage must contain content or tool_calls"
+  },
+  "generated_at": "2026-07-14T11:16:27+08:00"
+}

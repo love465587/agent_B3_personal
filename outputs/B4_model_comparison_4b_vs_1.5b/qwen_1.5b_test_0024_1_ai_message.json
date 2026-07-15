@@ -1,0 +1,25 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "search_files",
+      "name": "local_file_search",
+      "args": {
+        "query": "*/*.md",
+        "root_dir": "./data/",
+        "file_types": [
+          "md"
+        ],
+        "top_k": -1
+      }
+    },
+    {
+      "id": "sum_sizes",
+      "name": "calculator",
+      "args": {
+        "expression": "reduce((acc, cur) => acc + parseInt(cur.size), 0)"
+      }
+    }
+  ]
+}

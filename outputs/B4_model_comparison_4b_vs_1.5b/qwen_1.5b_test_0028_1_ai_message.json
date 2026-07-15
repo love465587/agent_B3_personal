@@ -1,0 +1,26 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "search_files",
+      "name": "local_file_search",
+      "args": {
+        "query": "*.yaml",
+        "root_dir": "./data/",
+        "file_types": [
+          "yaml"
+        ],
+        "top_k": 5
+      }
+    },
+    {
+      "id": "compare_contents",
+      "name": "file_reader",
+      "args": {
+        "path": "./data/search_results.yaml",
+        "max_chars": 1000
+      }
+    }
+  ]
+}

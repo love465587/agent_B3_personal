@@ -1,0 +1,152 @@
+{
+  "mem_course_001": {
+    "memory_id": "mem_course_001",
+    "memory_type": "global",
+    "title": "Agent 基础概念",
+    "summary": "Agent 系统由模型、工具、记忆和执行循环组成。",
+    "path": "global/mem_course_001.md",
+    "conversation_id": null,
+    "created_at": "2026-06-20T00:00:00+08:00",
+    "updated_at": "2026-06-20T00:00:00+08:00"
+  },
+  "mem_conversation_conv_000": {
+    "memory_id": "mem_conversation_conv_000",
+    "memory_type": "conversation",
+    "title": "Conversation conv_000",
+    "summary": "1. Agent（智能体）是一个能够自主感知环境、做出决策并执行行动的实体，通常由感知、决策、执行和记忆等模块组成。\n2. 它通过工具与环境交互，具备目标导向的自主性，能根据任务动态调整行为，广泛应用于自动化、AI 助手和复杂系统控制等领域。",
+    "path": "conversations/conv_000.md",
+    "conversation_id": "conv_000",
+    "created_at": "2026-06-22T14:07:46+00:00",
+    "updated_at": "2026-07-14T15:24:39+08:00"
+  },
+  "mem_conversation_conv_001": {
+    "memory_id": "mem_conversation_conv_001",
+    "memory_type": "conversation",
+    "title": "Conversation conv_001",
+    "summary": "Agent 系统由 Runtime、LLM、Tools 和 Memory 四大模块组成，通过接收目标、拆解任务、调用计算器/文件读写/搜索/表格分析/格式转换等工具获取信息，最终综合生成回答。",
+    "path": "conversations/conv_001.md",
+    "conversation_id": "conv_001",
+    "created_at": "2026-06-25T13:14:02+08:00",
+    "updated_at": "2026-07-15T11:07:09+08:00"
+  },
+  "mem_conversation_conv_002": {
+    "memory_id": "mem_conversation_conv_002",
+    "memory_type": "conversation",
+    "title": "Conversation conv_002",
+    "summary": "## Results\n计算结果：56 × 29 + 81 = **1705**",
+    "path": "conversations/conv_002.md",
+    "conversation_id": "conv_002",
+    "created_at": "2026-07-09T15:31:02+08:00",
+    "updated_at": "2026-07-14T15:19:50+08:00"
+  },
+  "mem_conversation_test_001": {
+    "memory_id": "mem_conversation_test_001",
+    "memory_type": "conversation",
+    "title": "Conversation test_001",
+    "summary": "根据工具结果，已获取所需信息。",
+    "path": "conversations/test_001.md",
+    "conversation_id": "test_001",
+    "created_at": "2026-07-12T14:53:27+08:00",
+    "updated_at": "2026-07-12T14:53:27+08:00"
+  },
+  "mem_conversation_conv_1783839235786": {
+    "memory_id": "mem_conversation_conv_1783839235786",
+    "memory_type": "conversation",
+    "title": "Conversation conv_1783839235786",
+    "summary": "1. Agent 是 AI 系统，通过接收用户目标、拆解任务、调用工具获取信息、综合信息生成回答来工作。\n2. Agent 系统由 Runtime（控制运行流程）、LLM（负责决策和生成）、Tools（提供工具函数）、Memory（存储历史信息）四个模块组成。\n3. 系统内置多种工具，包括 calculator（计算）、file_reader（读文件）、local_file_search（搜文件）",
+    "path": "conversations/conv_1783839235786.md",
+    "conversation_id": "conv_1783839235786",
+    "created_at": "2026-07-12T14:53:39+08:00",
+    "updated_at": "2026-07-12T14:53:39+08:00"
+  },
+  "mem_conversation_conv_1783839228392": {
+    "memory_id": "mem_conversation_conv_1783839228392",
+    "memory_type": "conversation",
+    "title": "Conversation conv_1783839228392",
+    "summary": "根据工具结果，已获取所需信息。",
+    "path": "conversations/conv_1783839228392.md",
+    "conversation_id": "conv_1783839228392",
+    "created_at": "2026-07-12T14:53:47+08:00",
+    "updated_at": "2026-07-12T14:53:47+08:00"
+  },
+  "mem_conversation_conv_1783839309889": {
+    "memory_id": "mem_conversation_conv_1783839309889",
+    "memory_type": "conversation",
+    "title": "Conversation conv_1783839309889",
+    "summary": "1. Agent 是 AI 系统，通过接收用户目标、拆解任务、调用工具获取信息、综合信息生成回答来工作。\n2. Agent 系统由 Runtime（控制运行流程）、LLM（负责决策和生成）、Tools（提供工具函数）、Memory（存储历史信息）四个模块组成。\n3. 系统内置多种工具，包括 calculator（计算）、file_reader（读文件）、local_file_search（搜文件）",
+    "path": "conversations/conv_1783839309889.md",
+    "conversation_id": "conv_1783839309889",
+    "created_at": "2026-07-12T14:54:39+08:00",
+    "updated_at": "2026-07-12T14:54:39+08:00"
+  },
+  "mem_conversation_conv_1783839540870": {
+    "memory_id": "mem_conversation_conv_1783839540870",
+    "memory_type": "conversation",
+    "title": "Conversation conv_1783839540870",
+    "summary": "根据工具结果，已获取所需信息。",
+    "path": "conversations/conv_1783839540870.md",
+    "conversation_id": "conv_1783839540870",
+    "created_at": "2026-07-12T14:58:09+08:00",
+    "updated_at": "2026-07-12T14:58:09+08:00"
+  },
+  "mem_conversation_conv_1783839571716": {
+    "memory_id": "mem_conversation_conv_1783839571716",
+    "memory_type": "conversation",
+    "title": "Conversation conv_1783839571716",
+    "summary": "1. Agent 是 AI 系统，通过接收用户目标、拆解任务、调用工具获取信息、综合信息生成回答来工作。\n2. Agent 系统由 Runtime（控制运行流程）、LLM（负责决策和生成）、Tools（提供工具函数）、Memory（存储历史信息）四个模块组成。\n3. 系统内置多种工具，包括 calculator（计算）、file_reader（读文件）、local_file_search（搜文件）",
+    "path": "conversations/conv_1783839571716.md",
+    "conversation_id": "conv_1783839571716",
+    "created_at": "2026-07-12T14:59:01+08:00",
+    "updated_at": "2026-07-12T14:59:01+08:00"
+  },
+  "mem_conversation_conv_1783840009142": {
+    "memory_id": "mem_conversation_conv_1783840009142",
+    "memory_type": "conversation",
+    "title": "Conversation conv_1783840009142",
+    "summary": "1. Agent 是 AI 系统，通过接收用户目标、拆解任务、调用工具获取信息、综合信息生成回答来工作。\n2. Agent 系统由 Runtime（控制运行流程）、LLM（负责决策和生成）、Tools（提供工具函数）、Memory（存储历史信息）四个模块组成。\n3. 系统内置多种工具，包括 calculator（计算）、file_reader（读文件）、local_file_search（搜文件）",
+    "path": "conversations/conv_1783840009142.md",
+    "conversation_id": "conv_1783840009142",
+    "created_at": "2026-07-12T15:06:14+08:00",
+    "updated_at": "2026-07-12T15:06:14+08:00"
+  },
+  "mem_conversation_conv_1783840232632": {
+    "memory_id": "mem_conversation_conv_1783840232632",
+    "memory_type": "conversation",
+    "title": "Conversation conv_1783840232632",
+    "summary": "1. Agent 是 AI 系统，通过接收用户目标、拆解任务、调用工具获取信息、综合信息生成回答来工作。\n2. Agent 系统由 Runtime（控制运行流程）、LLM（负责决策和生成）、Tools（提供工具函数）、Memory（存储历史信息）四个模块组成。\n3. 系统内置多种工具，包括 calculator（计算）、file_reader（读文件）、local_file_search（搜文件）",
+    "path": "conversations/conv_1783840232632.md",
+    "conversation_id": "conv_1783840232632",
+    "created_at": "2026-07-12T15:10:08+08:00",
+    "updated_at": "2026-07-12T15:10:08+08:00"
+  },
+  "mem_conversation_conv_1783840658760": {
+    "memory_id": "mem_conversation_conv_1783840658760",
+    "memory_type": "conversation",
+    "title": "Conversation conv_1783840658760",
+    "summary": "2",
+    "path": "conversations/conv_1783840658760.md",
+    "conversation_id": "conv_1783840658760",
+    "created_at": "2026-07-12T15:17:05+08:00",
+    "updated_at": "2026-07-12T15:17:05+08:00"
+  },
+  "mem_conversation_conv_1783841032157": {
+    "memory_id": "mem_conversation_conv_1783841032157",
+    "memory_type": "conversation",
+    "title": "Conversation conv_1783841032157",
+    "summary": "1+1=2",
+    "path": "conversations/conv_1783841032157.md",
+    "conversation_id": "conv_1783841032157",
+    "created_at": "2026-07-12T15:23:27+08:00",
+    "updated_at": "2026-07-12T15:23:54+08:00"
+  },
+  "mem_conversation_conv_sample_001": {
+    "memory_id": "mem_conversation_conv_sample_001",
+    "memory_type": "conversation",
+    "title": "Conversation conv_sample_001",
+    "summary": "Agent 会结合模型、工具和记忆完成任务。",
+    "path": "conversations/conv_sample_001.md",
+    "conversation_id": "conv_sample_001",
+    "created_at": "2026-07-14T11:00:18+08:00",
+    "updated_at": "2026-07-14T11:57:42+08:00"
+  }
+}

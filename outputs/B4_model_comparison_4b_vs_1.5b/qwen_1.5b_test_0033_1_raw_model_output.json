@@ -1,0 +1,42 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "```json\n{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"find_yaml_files\",\n      \"name\": \"local_file_search\",\n      \"args\": {\n        \"query\": \"*.yaml\",\n        \"root_dir\": \"./config/\",\n        \"file_types\": [\"yaml\"],\n        \"top_k\": 5\n      }\n    },\n    {\n      \"id\": \"compare_yaml_files\",\n      \"name\": \"file_diff\",\n      \"args\": {\n        \"files\": [\n          {\"path\": \"config/file1.yaml\"},\n          {\"path\": \"config/file2.yaml\"}\n        ]\n      }\n    }\n  ]\n}\n```",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "find_yaml_files",
+        "name": "local_file_search",
+        "args": {
+          "query": "*.yaml",
+          "root_dir": "./config/",
+          "file_types": [
+            "yaml"
+          ],
+          "top_k": 5
+        }
+      },
+      {
+        "id": "compare_yaml_files",
+        "name": "file_diff",
+        "args": {
+          "files": [
+            {
+              "path": "config/file1.yaml"
+            },
+            {
+              "path": "config/file2.yaml"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:21:00+08:00"
+}

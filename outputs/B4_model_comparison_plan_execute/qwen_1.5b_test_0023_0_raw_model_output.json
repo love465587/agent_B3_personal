@@ -1,0 +1,35 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Read docs/agent_intro.txt\\n2. Search for 'tool'\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"file_reader\", \"args\": {\"path\": \"docs/agent_intro.txt\", \"max_chars\": 2000}},\n    {\"id\": \"call_002\", \"name\": \"searcher\", \"args\": {\"query\": \"tool\", \"root_dir\": \"data\", \"file_types\": [\"txt\"]}}\n  ]\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Read docs/agent_intro.txt\n2. Search for 'tool'",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "file_reader",
+        "args": {
+          "path": "docs/agent_intro.txt",
+          "max_chars": 2000
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "searcher",
+        "args": {
+          "query": "tool",
+          "root_dir": "data",
+          "file_types": [
+            "txt"
+          ]
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:42:24+08:00"
+}

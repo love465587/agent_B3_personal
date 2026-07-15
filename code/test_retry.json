@@ -1,0 +1,11 @@
+{
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "docs/not_exist_123456.txt"
+      }
+    }
+  ]
+}

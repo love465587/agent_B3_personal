@@ -1,0 +1,21 @@
+{
+  "role": "assistant",
+  "content": "This is the result of reading 'docs/agent_intro.txt' and calculating its total.",
+  "tool_calls": [
+    {
+      "id": "file_reader",
+      "name": "file_reader",
+      "args": {
+        "path": "docs/agent_intro.txt",
+        "max_chars": 2000
+      }
+    },
+    {
+      "id": "calculator",
+      "name": "calculator",
+      "args": {
+        "expression": "sum(range(1, 20))"
+      }
+    }
+  ]
+}

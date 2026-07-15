@@ -1,0 +1,33 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Perform a local file search for documents containing 'API'\n2. Extract key information from each document found\n3. Generate an overall summary of extracted information",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "local_file_search",
+      "args": {
+        "query": "API",
+        "root_dir": "./docs",
+        "file_types": [
+          "md",
+          "txt"
+        ],
+        "top_k": 5
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "extract_key_info",
+      "args": {
+        "documents": "search_results"
+      }
+    },
+    {
+      "id": "call_003",
+      "name": "generate_summary",
+      "args": {
+        "key_info": "extracted_info"
+      }
+    }
+  ]
+}

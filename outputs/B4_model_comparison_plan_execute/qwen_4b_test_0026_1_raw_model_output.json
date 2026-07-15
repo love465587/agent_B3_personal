@@ -1,0 +1,24 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. 读取 sales.csv 文件\\n2. 对数据进行统计分析\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"table_analyzer\", \"args\": {\"path\": \"sales.csv\", \"describe\": true}}\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. 读取 sales.csv 文件\n2. 对数据进行统计分析",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "table_analyzer",
+        "args": {
+          "path": "sales.csv",
+          "describe": true
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:25:43+08:00"
+}

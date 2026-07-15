@@ -1,0 +1,6 @@
+{
+  "query": "tool",
+  "root_dir": "docs",
+  "search_in_filename": true,
+  "top_k": 5
+}

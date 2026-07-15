@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"(23 + 45 + 67 + 89) / 4 = 64.75\",\n  \"tool_calls\": []\n}",
+  "parsed_candidate": {
+    "content": "(23 + 45 + 67 + 89) / 4 = 64.75",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:18:26+08:00"
+}

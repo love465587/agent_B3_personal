@@ -1,0 +1,34 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Perform multiplication: 25 * 4 = 100\n2. Perform division: 36 / 6 = 6\n3. Add the results: 100 + 6 = 106\n4. Subtract: 106 - 18 = 88",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "calculator",
+      "args": {
+        "expression": "25 * 4"
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "calculator",
+      "args": {
+        "expression": "36 / 6"
+      }
+    },
+    {
+      "id": "call_003",
+      "name": "calculator",
+      "args": {
+        "expression": "100 + 6"
+      }
+    },
+    {
+      "id": "call_004",
+      "name": "calculator",
+      "args": {
+        "expression": "call_003.result - 18"
+      }
+    }
+  ]
+}

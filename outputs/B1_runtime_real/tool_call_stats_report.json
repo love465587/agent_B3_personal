@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-07-14T13:22:23+08:00",
+  "global_total_calls": 3,
+  "global_success": 2,
+  "global_failed": 1,
+  "global_fail_rate_pct": 33.33,
+  "tool_detail": {
+    "file_reader": {
+      "total_calls": 1,
+      "success": 0,
+      "failed": 0,
+      "fail_rate_pct": 0.0,
+      "avg_latency_ms": 0.01
+    },
+    "calculator": {
+      "total_calls": 1,
+      "success": 0,
+      "failed": 0,
+      "fail_rate_pct": 0.0,
+      "avg_latency_ms": 0.994
+    },
+    "local_file_search": {
+      "total_calls": 1,
+      "success": 0,
+      "failed": 0,
+      "fail_rate_pct": 0.0,
+      "avg_latency_ms": 0.816
+    }
+  }
+}

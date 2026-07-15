@@ -1,0 +1,29 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Search for files containing '数据' (data) in the data directory\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"数据\", \"root_dir\": \"\", \"file_types\": [\"txt\", \"md\"], \"top_k\": 10}}\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Search for files containing '数据' (data) in the data directory",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "数据",
+          "root_dir": "",
+          "file_types": [
+            "txt",
+            "md"
+          ],
+          "top_k": 10
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:31:55+08:00"
+}

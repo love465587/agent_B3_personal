@@ -1,0 +1,81 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a local tool-using agent. Use available tools when needed. Do not invent file contents. If the user asks about a local file, use the file reading tool. If a tool is needed, choose exactly one tool and wait for its ToolMessage before deciding whether another tool is needed. Never request multiple tools in the same response. If tool results are provided, answer based on the tool results. Follow the user's output requirements.\n\nWhen using tools:\n1. Think step by step\n2. Call one tool at a time\n3. Analyze the result before deciding next action\n4. Provide final answer when all needed information is collected\n\nAvailable tools are described in the tools schema below.\n\n<memory id=\"mem_fixture_001\" type=\"global\">\nAgent 系统由模型、工具、记忆和执行循环组成。\n</memory>"
+    },
+    {
+      "role": "user",
+      "content": "帮我阅读 docs/agent_intro.txt，总结三条中文要点。"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_fixture_001",
+          "name": "file_reader",
+          "args": {
+            "path": "docs/agent_intro.txt",
+            "max_chars": 2000
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "call_fixture_001",
+      "name": "file_reader",
+      "content": "{\"skill_name\":\"file_reader\",\"status\":\"success\",\"input\":{\"path\":\"docs/agent_intro.txt\",\"max_chars\":2000},\"output\":{\"content\":\"Agent 系统通常由模型、工具、记忆和执行循环组成。\\n工具调用让模型能够读取本地文件、执行计算，并把结果用于后续回答。\\nMemory 为 Agent 提供全局知识和历史对话上下文。\",\"num_chars\":92,\"source\":\"docs/agent_intro.txt\",\"truncated\":false},\"error\":null,\"latency_ms\":0.0}",
+      "status": "success"
+    }
+  ],
+  "tool_rounds": 1,
+  "llm_calls": 1,
+  "turns": [
+    {
+      "turn_index": 1,
+      "ai_message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_fixture_001",
+            "name": "file_reader",
+            "args": {
+              "path": "docs/agent_intro.txt",
+              "max_chars": 2000
+            }
+          }
+        ]
+      },
+      "llm_status": "success",
+      "llm_error": null,
+      "tool_messages": [
+        {
+          "role": "tool",
+          "tool_call_id": "call_fixture_001",
+          "name": "file_reader",
+          "content": "{\"skill_name\":\"file_reader\",\"status\":\"success\",\"input\":{\"path\":\"docs/agent_intro.txt\",\"max_chars\":2000},\"output\":{\"content\":\"Agent 系统通常由模型、工具、记忆和执行循环组成。\\n工具调用让模型能够读取本地文件、执行计算，并把结果用于后续回答。\\nMemory 为 Agent 提供全局知识和历史对话上下文。\",\"num_chars\":92,\"source\":\"docs/agent_intro.txt\",\"truncated\":false},\"error\":null,\"latency_ms\":0.0}",
+          "status": "success"
+        }
+      ],
+      "latency_ms": 0.038
+    }
+  ],
+  "all_tool_messages": [
+    {
+      "role": "tool",
+      "tool_call_id": "call_fixture_001",
+      "name": "file_reader",
+      "content": "{\"skill_name\":\"file_reader\",\"status\":\"success\",\"input\":{\"path\":\"docs/agent_intro.txt\",\"max_chars\":2000},\"output\":{\"content\":\"Agent 系统通常由模型、工具、记忆和执行循环组成。\\n工具调用让模型能够读取本地文件、执行计算，并把结果用于后续回答。\\nMemory 为 Agent 提供全局知识和历史对话上下文。\",\"num_chars\":92,\"source\":\"docs/agent_intro.txt\",\"truncated\":false},\"error\":null,\"latency_ms\":0.0}",
+      "status": "success"
+    }
+  ],
+  "final_answer": "",
+  "status": "success",
+  "terminal_error": null,
+  "warnings": [],
+  "current_sys_prompt": "You are a local tool-using agent. Use available tools when needed. Do not invent file contents. If the user asks about a local file, use the file reading tool. If a tool is needed, choose exactly one tool and wait for its ToolMessage before deciding whether another tool is needed. Never request multiple tools in the same response. If tool results are provided, answer based on the tool results. Follow the user's output requirements.\n\nWhen using tools:\n1. Think step by step\n2. Call one tool at a time\n3. Analyze the result before deciding next action\n4. Provide final answer when all needed information is collected\n\nAvailable tools are described in the tools schema below.\n\n<memory id=\"mem_fixture_001\" type=\"global\">\nAgent 系统由模型、工具、记忆和执行循环组成。\n</memory>",
+  "prompt_ptr": 0
+}

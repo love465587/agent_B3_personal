@@ -1,0 +1,31 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Search for all .yaml configuration files.\n2. Compare each YAML file with another known good version.\n3. Generate a report summarizing differences.",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "local_file_search",
+      "args": {
+        "query": "*.yaml",
+        "root_dir": "/path/to/config/directory",
+        "file_types": [
+          "yaml"
+        ]
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "yaml_diff_tool",
+      "args": {
+        "files": "all_yaml_files"
+      }
+    },
+    {
+      "id": "call_003",
+      "name": "report_generator",
+      "args": {
+        "diffs": "yaml_differences_report"
+      }
+    }
+  ]
+}

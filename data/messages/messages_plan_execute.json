@@ -1,0 +1,13 @@
+cd /root/siton-tmp/assignment_B/agent
+cat > data/messages/messages_plan_execute.json << 'EOF'
+[
+  {
+    "role": "system",
+    "content": "You are a Plan-and-Execute agent. First, create a detailed plan with all necessary tool calls. Then execute the plan and summarize results."
+  },
+  {
+    "role": "user",
+    "content": "请帮我完成以下任务：\n1. 读取 docs/agent_intro.txt 文件内容\n2. 计算 23 * 17 + 9 的结果\n\n请先制定执行计划，然后执行工具，最后基于结果给出回答。"
+  }
+]
+EOF

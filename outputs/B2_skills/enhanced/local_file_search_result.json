@@ -1,0 +1,36 @@
+{
+  "skill_name": "local_file_search",
+  "status": "success",
+  "input": {
+    "query": "agent",
+    "root_dir": ".",
+    "file_types": [
+      "json"
+    ],
+    "top_k": 3
+  },
+  "output": {
+    "results": [
+      {
+        "path": "benchmark/model_comparison_extended.json",
+        "score": 8,
+        "snippet": "...{\"role\": \"system\", \"content\": \"You are a tool-using agent. Use tools when needed.\"},         {\"role\": \"user\", \"c...",
+        "match_type": "content"
+      },
+      {
+        "path": "messages/messages_with_tool.json",
+        "score": 7,
+        "snippet": "...{\"role\": \"system\", \"content\": \"You are a local tool-using agent. If a tool is needed, choose exactly one tool and wait...",
+        "match_type": "content"
+      },
+      {
+        "path": "benchmark/model_comparison_input.json",
+        "score": 6,
+        "snippet": "...role\": \"system\",           \"content\": \"You are a tool-using agent. Use tools when needed.\"         },         {...",
+        "match_type": "content"
+      }
+    ]
+  },
+  "error": null,
+  "latency_ms": 2.434
+}

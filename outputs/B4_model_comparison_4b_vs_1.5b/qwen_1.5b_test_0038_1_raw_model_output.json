@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "请提供您需要检查的文件内容，以便我能够帮助您进行分析。",
+  "parsed_candidate": {
+    "content": "请提供您需要检查的文件内容，以便我能够帮助您进行分析。",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:21:54+08:00"
+}

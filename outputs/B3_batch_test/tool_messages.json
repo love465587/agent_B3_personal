@@ -1,0 +1,44 @@
+[
+  {
+    "role": "tool",
+    "tool_call_id": "b_001",
+    "name": "calculator",
+    "content": "{\"skill_name\":\"calculator\",\"status\":\"success\",\"input\":{\"expression\":\"100 * 20 + 5\"},\"output\":{\"result\":2005},\"error\":null,\"latency_ms\":0.515}",
+    "status": "success"
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "b_001",
+    "name": "calculator",
+    "content": "{\"skill_name\":\"calculator\",\"status\":\"success\",\"input\":{\"expression\":\"100 * 20 + 5\"},\"output\":{\"result\":2005},\"error\":null,\"latency_ms\":0.515}",
+    "status": "success"
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "b_001",
+    "name": "calculator",
+    "content": "{\"skill_name\":\"calculator\",\"status\":\"success\",\"input\":{\"expression\":\"100 * 20 + 5\"},\"output\":{\"result\":2005},\"error\":null,\"latency_ms\":0.515}",
+    "status": "success"
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "b_004",
+    "name": "file_reader",
+    "content": "{\"skill_name\":\"file_reader\",\"status\":\"success\",\"input\":{\"path\":\"docs/agent_intro.txt\",\"max_chars\":1000},\"output\":{\"content\":\"Agent 系统通常由模型、工具、记忆和执行循环组成。\\n工具调用让模型能够读取本地文件、执行计算，并把结果用于后续回答。\\nMemory 为 Agent 提供全局知识和历史对话上下文。\\n\",\"num_chars\":92,\"source\":\"docs/agent_intro.txt\",\"truncated\":false},\"error\":null,\"latency_ms\":0.363}",
+    "status": "success"
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "b_005",
+    "name": "file_reader",
+    "content": "{\"skill_name\":\"file_reader\",\"status\":\"error\",\"input\":{\"path\":\"docs/not_exist.txt\",\"max_chars\":1000},\"output\":null,\"error\":{\"type\":\"FileNotFoundError\",\"message\":\"file not found: docs/not_exist.txt\"},\"latency_ms\":0.518}",
+    "status": "error"
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "b_006",
+    "name": "calculator",
+    "content": "{\"skill_name\":\"calculator\",\"status\":\"error\",\"input\":{},\"output\":null,\"error\":{\"type\":\"ValueError\",\"message\":\"missing required parameters: expression\"},\"latency_ms\":0.019}",
+    "status": "error"
+  }
+]

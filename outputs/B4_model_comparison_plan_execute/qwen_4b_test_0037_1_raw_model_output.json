@@ -1,0 +1,65 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. 搜索项目根目录下的主要模块文件（如 README.md, package.json, requirements.txt, main.py 等）\\n2. 读取这些关键文件以了解项目结构和主要功能\\n3. 根据读取的内容生成项目文档\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"README\", \"root_dir\": \".\", \"file_types\": [\"md\", \"txt\"], \"top_k\": 5}},\n    {\"id\": \"call_002\", \"name\": \"local_file_search\", \"args\": {\"query\": \"package.json\", \"root_dir\": \".\", \"file_types\": [\"json\"], \"top_k\": 1}},\n    {\"id\": \"call_003\", \"name\": \"local_file_search\", \"args\": {\"query\": \"requirements.txt\", \"root_dir\": \".\", \"file_types\": [\"txt\"], \"top_k\": 1}},\n    {\"id\": \"call_004\", \"name\": \"local_file_search\", \"args\": {\"query\": \"main\", \"root_dir\": \".\", \"file_types\": [\"py\"], \"top_k\": 3}}\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. 搜索项目根目录下的主要模块文件（如 README.md, package.json, requirements.txt, main.py 等）\n2. 读取这些关键文件以了解项目结构和主要功能\n3. 根据读取的内容生成项目文档",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "README",
+          "root_dir": ".",
+          "file_types": [
+            "md",
+            "txt"
+          ],
+          "top_k": 5
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "local_file_search",
+        "args": {
+          "query": "package.json",
+          "root_dir": ".",
+          "file_types": [
+            "json"
+          ],
+          "top_k": 1
+        }
+      },
+      {
+        "id": "call_003",
+        "name": "local_file_search",
+        "args": {
+          "query": "requirements.txt",
+          "root_dir": ".",
+          "file_types": [
+            "txt"
+          ],
+          "top_k": 1
+        }
+      },
+      {
+        "id": "call_004",
+        "name": "local_file_search",
+        "args": {
+          "query": "main",
+          "root_dir": ".",
+          "file_types": [
+            "py"
+          ],
+          "top_k": 3
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:31:03+08:00"
+}

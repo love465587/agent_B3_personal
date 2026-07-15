@@ -1,0 +1,39 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. 读取配置文件以获取参数\\n2. 根据配置参数计算相关数值\\n3. 搜索相关文档以获取更多信息\\n4. 生成执行计划\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"file_reader\", \"args\": {\"path\": \"config.yaml\", \"max_chars\": 2000}},\n    {\"id\": \"call_002\", \"name\": \"calculator\", \"args\": {\"expression\": \"100 + 200 * 3\"}},\n    {\"id\": \"call_003\", \"name\": \"local_file_search\", \"args\": {\"query\": \"execution plan\", \"top_k\": 5}}\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. 读取配置文件以获取参数\n2. 根据配置参数计算相关数值\n3. 搜索相关文档以获取更多信息\n4. 生成执行计划",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "file_reader",
+        "args": {
+          "path": "config.yaml",
+          "max_chars": 2000
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "calculator",
+        "args": {
+          "expression": "100 + 200 * 3"
+        }
+      },
+      {
+        "id": "call_003",
+        "name": "local_file_search",
+        "args": {
+          "query": "execution plan",
+          "top_k": 5
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:30:07+08:00"
+}

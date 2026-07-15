@@ -1,0 +1,199 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "calculator",
+      "description": "支持的运算：+、-、*、/、//、%、**（幂）、一元 +、一元 -\n限制：表达式 ≤200 字符，指数 ≤12，结果 ≤1e100\n\nArgs:\n    expression: 数学表达式字符串，如 \"23 * 17 + 9\" 或 \"(1+2)*3\"\n\nReturns:\n    {\"result\": <int|float>}  — 计算结果\n\nRaises:\n    ParamTypeError: expression 不是字符串\n    ParamValueError: expression 是空串\n    CalcSyntaxError: 表达式过长或包含语法错误\n    CodeInjectionError: 检测到危险模式（__import__/eval 等）\n    CalcDivisionByZeroError: 除零\n    CalcExponentError: 指数 > 12\n    CalcOverflowError: 结果溢出\n    CalcUnsupportedError: 不支持的操作",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "expression": {
+            "type": "string",
+            "description": "数学表达式字符串，如 \"23 * 17 + 9\" 或 \"(1+2)*3\""
+          }
+        },
+        "required": [
+          "expression"
+        ],
+        "additionalProperties": false
+      },
+      "x-returns": {
+        "type": "object",
+        "properties": {
+          "result": {
+            "type": "string",
+            "description": "Function execution result"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "file_reader",
+      "description": "Read content from a local text or markdown file. Returns the file content up to max_chars.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Path to the file to read, relative to data_root"
+          },
+          "max_chars": {
+            "type": "integer",
+            "description": "Maximum number of characters to read from the file (default: 2000)"
+          }
+        },
+        "required": [
+          "path"
+        ],
+        "additionalProperties": false
+      },
+      "x-returns": {
+        "type": "object",
+        "properties": {
+          "content": {
+            "type": "string",
+            "description": "The file content"
+          },
+          "path": {
+            "type": "string",
+            "description": "Absolute path of the file read"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "local_file_search",
+      "description": "Search for files in a local directory. Returns file paths, matching snippets, and relevance scores.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The search query string"
+          },
+          "directory": {
+            "type": "string",
+            "description": "Directory to search in, relative to data_root (default: docs)"
+          },
+          "max_results": {
+            "type": "integer",
+            "description": "Maximum number of results to return (default: 10)"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "x-returns": {
+        "type": "object",
+        "properties": {
+          "results": {
+            "type": "array",
+            "description": "List of search results with file path, snippet, and score"
+          },
+          "total_found": {
+            "type": "integer",
+            "description": "Total number of matching files found"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "table_analyzer",
+      "description": "Analyze a CSV or TSV file. Returns basic information and statistical summary of the table.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Path to the CSV/TSV file, relative to data_root"
+          },
+          "delimiter": {
+            "type": "string",
+            "description": "Delimiter used in the file (default: comma for CSV, tab for TSV)"
+          },
+          "max_rows": {
+            "type": "integer",
+            "description": "Maximum rows to process for statistics (default: 1000)"
+          }
+        },
+        "required": [
+          "path"
+        ],
+        "additionalProperties": false
+      },
+      "x-returns": {
+        "type": "object",
+        "properties": {
+          "columns": {
+            "type": "array",
+            "description": "List of column names"
+          },
+          "row_count": {
+            "type": "integer",
+            "description": "Total number of rows in the table"
+          },
+          "summary": {
+            "type": "object",
+            "description": "Statistical summary for each column"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "format_converter",
+      "description": "Convert text content to markdown or JSON format and save to a file.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "content": {
+            "type": "string",
+            "description": "The content to convert"
+          },
+          "input_format": {
+            "type": "string",
+            "description": "Input format: 'text', 'json', or 'markdown' (default: text)"
+          },
+          "output_format": {
+            "type": "string",
+            "description": "Output format: 'markdown' or 'json' (default: markdown)"
+          },
+          "output_filename": {
+            "type": "string",
+            "description": "Output filename (without extension), will be saved to data_root"
+          }
+        },
+        "required": [
+          "content"
+        ],
+        "additionalProperties": false
+      },
+      "x-returns": {
+        "type": "object",
+        "properties": {
+          "output_path": {
+            "type": "string",
+            "description": "Path to the saved output file"
+          },
+          "output_format": {
+            "type": "string",
+            "description": "Output format used"
+          }
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "data found at /data/root",
+  "tool_calls": []
+}

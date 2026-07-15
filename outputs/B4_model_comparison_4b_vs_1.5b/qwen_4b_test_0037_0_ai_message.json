@@ -1,0 +1,32 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "local_file_search",
+      "args": {
+        "query": "README",
+        "root_dir": ".",
+        "file_types": [
+          "md",
+          "txt"
+        ],
+        "top_k": 5
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "local_file_search",
+      "args": {
+        "query": "src",
+        "root_dir": ".",
+        "file_types": [
+          "md",
+          "txt"
+        ],
+        "top_k": 5
+      }
+    }
+  ]
+}

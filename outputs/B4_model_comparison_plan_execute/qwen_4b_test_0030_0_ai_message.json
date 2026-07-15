@@ -1,0 +1,29 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. 读取数据文件（假设文件名为 data.txt）\n2. 计算统计值（如平均值、总和、最大值、最小值等）\n3. 生成分析报告",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "data.txt",
+        "max_chars": 2000
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "calculator",
+      "args": {
+        "expression": "sum"
+      }
+    },
+    {
+      "id": "call_003",
+      "name": "format_converter",
+      "args": {
+        "text": "统计分析报告",
+        "target_format": "markdown"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. 读取数据文件",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "data.txt",
+        "max_chars": 2000
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Perform a local file search for documents containing 'API'\\n2. Extract key information from each document found\\n3. Generate an overall summary of extracted information\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"API\", \"root_dir\": \"./docs\", \"file_types\": [\"md\", \"txt\"], \"top_k\": 5}},\n    {\"id\": \"call_002\", \"name\": \"extract_key_info\", \"args\": {\"documents\": \"search_results\"}},\n    {\"id\": \"call_003\", \"name\": \"generate_summary\", \"args\": {\"key_info\": \"extracted_info\"}}\n  ]\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Perform a local file search for documents containing 'API'\n2. Extract key information from each document found\n3. Generate an overall summary of extracted information",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "API",
+          "root_dir": "./docs",
+          "file_types": [
+            "md",
+            "txt"
+          ],
+          "top_k": 5
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "extract_key_info",
+        "args": {
+          "documents": "search_results"
+        }
+      },
+      {
+        "id": "call_003",
+        "name": "generate_summary",
+        "args": {
+          "key_info": "extracted_info"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:43:53+08:00"
+}

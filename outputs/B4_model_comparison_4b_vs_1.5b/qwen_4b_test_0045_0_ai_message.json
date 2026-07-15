@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "您请求读取的文件路径未提供。请指定文件路径（相对于数据根目录），例如 'data/file.txt' 或 'docs/intro.md'，以便我为您读取。",
+  "tool_calls": []
+}

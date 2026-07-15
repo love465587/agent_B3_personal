@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n您没有提供具体的计算表达式，请提供您想要计算的数学表达式（例如：\"2+3*4\" 或 \"(10-5)*2\"）。",
+  "tool_calls": []
+}

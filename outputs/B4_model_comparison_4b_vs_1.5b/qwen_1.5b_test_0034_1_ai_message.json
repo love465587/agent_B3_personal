@@ -1,0 +1,41 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "search_python_files",
+      "name": "local_file_search",
+      "args": {
+        "query": "main.py",
+        "root_dir": "./src/",
+        "file_types": [
+          "py"
+        ],
+        "top_k": 5
+      }
+    },
+    {
+      "id": "read_main_code",
+      "name": "file_reader",
+      "args": {
+        "path": "src/main.py",
+        "max_chars": -1
+      }
+    },
+    {
+      "id": "analyze_structure",
+      "name": "table_analyzer",
+      "args": {
+        "path": "src/main.py"
+      }
+    },
+    {
+      "id": "generate_documentation",
+      "name": "format_converter",
+      "args": {
+        "text": "Generated documentation here.",
+        "target_format": "markdown"
+      }
+    }
+  ]
+}

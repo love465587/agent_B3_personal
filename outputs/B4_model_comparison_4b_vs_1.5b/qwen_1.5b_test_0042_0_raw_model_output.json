@@ -1,0 +1,16 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"541\",\"tool_calls\":[],\"tool_requests\":[]}",
+  "parsed_candidate": {
+    "content": "541",
+    "tool_calls": [],
+    "tool_requests": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:22:04+08:00"
+}

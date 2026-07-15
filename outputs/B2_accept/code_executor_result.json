@@ -1,0 +1,18 @@
+{
+  "skill_name": "code_executor",
+  "status": "error",
+  "input": {
+    "code": "while True:\n    pass",
+    "timeout_seconds": 2
+  },
+  "output": null,
+  "error": {
+    "error_code": "SYSTEM_TIMEOUT",
+    "message": "skill 'code_executor' timed out after 2s",
+    "details": {
+      "skill_name": "code_executor",
+      "timeout_seconds": 2
+    }
+  },
+  "latency_ms": 2010.709
+}

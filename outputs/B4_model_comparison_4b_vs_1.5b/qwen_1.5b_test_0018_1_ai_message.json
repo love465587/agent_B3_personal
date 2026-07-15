@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "这是 docs/large_file.txt 文件的前2000个字符。",
+  "tool_calls": []
+}

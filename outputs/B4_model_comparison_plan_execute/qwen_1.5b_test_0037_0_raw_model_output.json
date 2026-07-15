@@ -1,0 +1,31 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "PLAN PHASE (when you need tools):\n\n```json\n{\n  \"content\": \"## Execution Plan\\n1. Analyze project structure\\n2. Identify main modules\\n3. Generate project documentation\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"project_structure_analyzer\", \"args\": {}},\n    {\"id\": \"call_002\", \"name\": \"module_identifier\", \"args\": {}},\n    {\"id\": \"call_003\", \"name\": \"document_generator\", \"args\": {}}\n  ]\n}\n```\n\nEXECUTE PHASE (after tools complete, when giving final answer):\n\n```json\n{\n  \"content\": \"## Results\\nProject analysis completed.\\nMain modules identified as:\\n- Module A\\n- Module B\\n- Module C\\nGenerated project documentation available at ./documentation/project_documentation.md\",\n  \"tool_calls\": []\n}\n```",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "project_structure_analyzer",
+        "args": {}
+      },
+      {
+        "id": "call_002",
+        "name": "module_identifier",
+        "args": {}
+      },
+      {
+        "id": "call_003",
+        "name": "document_generator",
+        "args": {}
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:44:36+08:00"
+}

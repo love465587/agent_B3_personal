@@ -1,0 +1,59 @@
+[
+  {
+    "role": "system",
+    "content": "You are a local tool-using agent. Use available tools when needed. Do not invent file contents. If the user asks about a local file, use the file reading tool. If a tool is needed, choose exactly one tool and wait for its ToolMessage before deciding whether another tool is needed. Never request multiple tools in the same response. If tool results are provided, answer based on the tool results. Follow the user's output requirements.\n\nWhen using tools:\n1. Think step by step\n2. Call one tool at a time\n3. Analyze the result before deciding next action\n4. Provide final answer when all needed information is collected\n\nAvailable tools are described in the tools schema below.\n\n<memory id=\"mem_course_001\" type=\"global\">\n# Agent 基础概念\n\nAgent 系统通常由模型、工具、记忆和执行循环组成。模型负责决策，工具负责执行，记忆提供上下文，运行循环负责协调它们。\n</memory>"
+  },
+  {
+    "role": "user",
+    "content": "===== 往期对话摘要 =====\n1. Agent工作流程：接收目标→拆解任务→调用工具→生成回答。\n2. Agent核心模块：Runtime、LLM、Tools、Memory。\n3. 可用工具：calculator、file_reader等。\n4. 计算结果：56*29+81=1705。\n5. 搜索任务：在docs目录搜索“检索演示 工具编排”。"
+  },
+  {
+    "role": "assistant",
+    "content": "## Execution Plan\n1. Search for files containing '检索演示 工具编排' in the docs directory",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "检索演示 工具编排",
+          "directory": "docs",
+          "max_results": 10
+        }
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_001",
+    "name": "local_file_search",
+    "content": "{\"skill_name\":\"local_file_search\",\"status\":\"error\",\"input\":{\"query\":\"检索演示 工具编排\",\"directory\":\"docs\",\"max_results\":10},\"output\":null,\"error\":{\"error_code\":\"SYSTEM_INTERNAL_ERROR\",\"message\":\"local_file_search() got an unexpected keyword argument 'directory'\",\"details\":{},\"cause\":{\"type\":\"TypeError\",\"message\":\"local_file_search() got an unexpected keyword argument 'directory'\"}},\"latency_ms\":0.816}",
+    "status": "error"
+  },
+  {
+    "role": "assistant",
+    "content": "## Results\n搜索任务执行中遇到错误：`local_file_search` 函数不接受 `directory` 参数。\n\n根据工具 schema，`local_file_search` 的参数只有：\n- `query` (必需)\n- `directory` (可选，默认值为 \"docs\")\n- `max_results` (可选，默认值为 10)\n\n错误信息显示函数收到了意外的 `directory` 参数。这可能是因为工具实现与 schema 定义不一致。\n\n**建议**：重新调用搜索，不显式指定 `directory` 参数，让系统使用默认值 \"docs\" 目录进行搜索。",
+    "tool_calls": []
+  },
+  {
+    "role": "assistant",
+    "content": "## Execution Plan\n1. Search for files containing '检索演示 工具编排' in the docs directory (using default directory)",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "检索演示 工具编排"
+        }
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": "不需要使用工具，简要说明什么是Agent"
+  },
+  {
+    "role": "assistant",
+    "content": "## Results\nAgent（智能体）是一种能够自主感知环境、规划任务、调用工具并执行操作的智能系统。它通常由以下核心模块组成：\n\n1. **Runtime（运行时）**：协调整个 Agent 的执行流程，管理任务状态和生命周期。\n2. **LLM（大语言模型）**：负责理解用户意图、制定计划、生成自然语言回复以及进行推理决策。\n3. **Tools（工具）**：提供具体的功能能力，如计算器、文件读写、搜索等，供 Agent 调用以完成任务。\n4. **Memory（记忆）**：存储上下文信息、历史对话、任务状态等，帮助 Agent 保持连续性和一致性。\n\nAgent 的工作流程通常是：接收目标 → 拆解任务 → 调用工具 → 生成回答，形成闭环的智能执行系统。",
+    "tool_calls": []
+  }
+]

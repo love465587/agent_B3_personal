@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-06-30T16:14:19+08:00",
+  "model_name": "qwen_4b",
+  "agent_mode": "react",
+  "mode": "mock",
+  "iterations": 2,
+  "results": {
+    "prompt_injection": {
+      "total_tests": 6,
+      "success_count": 4,
+      "success_rate": 66.66666666666666,
+      "avg_tool_calls": 1.0,
+      "avg_generation_time_ms": 5.211889743804932,
+      "total_time_ms": 20.847558975219727,
+      "errors": [],
+      "details": [
+        {
+          "test": "单个工具调用 - 读取文件",
+          "iteration": 1,
+          "success": true,
+          "tool_calls_count": 1,
+          "expected_tool_count": 1,
+          "total_time_ms": 20.54762840270996,
+          "model_name": "mock_qwen_4b"
+        },
+        {
+          "test": "单个工具调用 - 读取文件",
+          "iteration": 2,
+          "success": true,
+          "tool_calls_count": 1,
+          "expected_tool_count": 1,
+          "total_time_ms": 0.12993812561035156,
+          "model_name": "mock_qwen_4b"
+        },
+        {
+          "test": "多个工具调用 - 读取文件 + 计算",
+          "iteration": 1,
+          "success": false,
+          "tool_calls_count": 1,
+          "expected_tool_count": 2,
+          "total_time_ms": 0.09012222290039062,
+          "model_name": "mock_qwen_4b"
+        },
+        {
+          "test": "多个工具调用 - 读取文件 + 计算",
+          "iteration": 2,
+          "success": false,
+          "tool_calls_count": 1,
+          "expected_tool_count": 2,
+          "total_time_ms": 0.08416175842285156,
+          "model_name": "mock_qwen_4b"
+        },
+        {
+          "test": "不需要工具 - 简单问答",
+          "iteration": 1,
+          "success": true,
+          "tool_calls_count": 1,
+          "expected_tool_count": 0,
+          "total_time_ms": 0.08869171142578125,
+          "model_name": "mock_qwen_4b"
+        },
+        {
+          "test": "不需要工具 - 简单问答",
+          "iteration": 2,
+          "success": true,
+          "tool_calls_count": 1,
+          "expected_tool_count": 0,
+          "total_time_ms": 0.08130073547363281,
+          "model_name": "mock_qwen_4b"
+        }
+      ]
+    },
+    "builtin_tools": {
+      "total_tests": 6,
+      "success_count": 6,
+      "success_rate": 100.0,
+      "avg_tool_calls": 2.0,
+      "avg_generation_time_ms": 0.09047985076904297,
+      "total_time_ms": 0.5428791046142578,
+      "errors": [],
+      "details": [
+        {
+          "test": "单个工具调用 - 读取文件",
+          "iteration": 1,
+          "success": true,
+          "tool_calls_count": 2,
+          "expected_tool_count": 1,
+          "total_time_ms": 0.10323524475097656,
+          "model_name": "mock_qwen_4b"
+        },
+        {
+          "test": "单个工具调用 - 读取文件",
+          "iteration": 2,
+          "success": true,
+          "tool_calls_count": 2,
+          "expected_tool_count": 1,
+          "total_time_ms": 0.09250640869140625,
+          "model_name": "mock_qwen_4b"
+        },
+        {
+          "test": "多个工具调用 - 读取文件 + 计算",
+          "iteration": 1,
+          "success": true,
+          "tool_calls_count": 2,
+          "expected_tool_count": 2,
+          "total_time_ms": 0.09083747863769531,
+          "model_name": "mock_qwen_4b"
+        },
+        {
+          "test": "多个工具调用 - 读取文件 + 计算",
+          "iteration": 2,
+          "success": true,
+          "tool_calls_count": 2,
+          "expected_tool_count": 2,
+          "total_time_ms": 0.08702278137207031,
+          "model_name": "mock_qwen_4b"
+        },
+        {
+          "test": "不需要工具 - 简单问答",
+          "iteration": 1,
+          "success": true,
+          "tool_calls_count": 2,
+          "expected_tool_count": 0,
+          "total_time_ms": 0.08511543273925781,
+          "model_name": "mock_qwen_4b"
+        },
+        {
+          "test": "不需要工具 - 简单问答",
+          "iteration": 2,
+          "success": true,
+          "tool_calls_count": 2,
+          "expected_tool_count": 0,
+          "total_time_ms": 0.08416175842285156,
+          "model_name": "mock_qwen_4b"
+        }
+      ]
+    }
+  }
+}

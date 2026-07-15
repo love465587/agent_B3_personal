@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "toolset": "advanced_tools",
+  "tool_count": 3,
+  "tools": [
+    "code_executor",
+    "file_reader_and_converter",
+    "search_and_summarize"
+  ]
+}

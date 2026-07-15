@@ -1,0 +1,36 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Search for files containing 'config' in the data directory\\n2. Read the first result found\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"config\", \"root_dir\": \".\", \"file_types\": [\"txt\", \"md\"], \"top_k\": 5}},\n    {\"id\": \"call_002\", \"name\": \"file_reader\", \"args\": {\"path\": \"result_path\"}}\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Search for files containing 'config' in the data directory\n2. Read the first result found",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "config",
+          "root_dir": ".",
+          "file_types": [
+            "txt",
+            "md"
+          ],
+          "top_k": 5
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "file_reader",
+        "args": {
+          "path": "result_path"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:39:43+08:00"
+}

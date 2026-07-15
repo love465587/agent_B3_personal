@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n您没有提供具体的计算表达式，请提供您想要计算的数学表达式（例如：\\\"2+3*4\\\" 或 \\\"(10-5)*2\\\"）。\",\n  \"tool_calls\": []\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n您没有提供具体的计算表达式，请提供您想要计算的数学表达式（例如：\"2+3*4\" 或 \"(10-5)*2\"）。",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:31:49+08:00"
+}

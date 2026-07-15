@@ -1,0 +1,25 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Read docs/agent_intro.txt\n2. Search for 'tool'",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "docs/agent_intro.txt",
+        "max_chars": 2000
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "searcher",
+      "args": {
+        "query": "tool",
+        "root_dir": "data",
+        "file_types": [
+          "txt"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Search for Python files.\\n2. Analyze main code structure.\\n3. Generate documentation.\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"*.py\", \"root_dir\": \".\", \"file_types\": [\"python\"]}},\n    {\"id\": \"call_002\", \"name\": \"code_structure_analyzer\", \"args\": {\"path\": \"main_code_path\"}},\n    {\"id\": \"call_003\", \"name\": \"documentation_generator\", \"args\": {\"code_path\": \"main_code_path\"}}\n  ]\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Search for Python files.\n2. Analyze main code structure.\n3. Generate documentation.",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "*.py",
+          "root_dir": ".",
+          "file_types": [
+            "python"
+          ]
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "code_structure_analyzer",
+        "args": {
+          "path": "main_code_path"
+        }
+      },
+      {
+        "id": "call_003",
+        "name": "documentation_generator",
+        "args": {
+          "code_path": "main_code_path"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:44:13+08:00"
+}

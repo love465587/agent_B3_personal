@@ -1,0 +1,39 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"\",\"tool_calls\":[{\"id\":\"call_001\",\"name\":\"local_file_search\",\"args\":{\"query\":\"data\",\"root_dir\":\"\",\"file_types\":[\"csv\",\"txt\",\"md\"],\"top_k\":10}},{\"id\":\"call_002\",\"name\":\"table_analyzer\",\"args\":{\"path\":\"data/sample.csv\",\"max_rows_preview\":10,\"describe\":true}}]}\n",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "data",
+          "root_dir": "",
+          "file_types": [
+            "csv",
+            "txt",
+            "md"
+          ],
+          "top_k": 10
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "table_analyzer",
+        "args": {
+          "path": "data/sample.csv",
+          "max_rows_preview": 10,
+          "describe": true
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:14:16+08:00"
+}

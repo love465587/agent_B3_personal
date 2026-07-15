@@ -1,0 +1,14 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"data found at /data/root\"}",
+  "parsed_candidate": {
+    "content": "data found at /data/root"
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:22:02+08:00"
+}

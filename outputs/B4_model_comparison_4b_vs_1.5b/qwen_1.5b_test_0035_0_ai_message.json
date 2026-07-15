@@ -1,0 +1,43 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "read_config",
+      "name": "file_reader",
+      "args": {
+        "path": "./config/config.txt",
+        "max_chars": 500
+      }
+    },
+    {
+      "id": "calculate_parameter",
+      "name": "calculator",
+      "args": {
+        "expression": "parameter_value = config['param1'] + config['param2'] - config['param3'] / config['param4']"
+      }
+    },
+    {
+      "id": "search_documents",
+      "name": "local_file_search",
+      "args": {
+        "query": "execution plan",
+        "root_dir": "docs/",
+        "file_types": [
+          "md",
+          "txt"
+        ],
+        "top_k": 5
+      }
+    },
+    {
+      "id": "generate_plan",
+      "name": "table_analyzer",
+      "args": {
+        "path": "docs/exec_plan.csv",
+        "max_rows_preview": 10,
+        "describe": true
+      }
+    }
+  ]
+}

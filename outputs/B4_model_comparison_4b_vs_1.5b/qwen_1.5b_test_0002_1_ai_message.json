@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "(45 * 32) / 16 + 8 = 105.0",
+  "tool_calls": []
+}

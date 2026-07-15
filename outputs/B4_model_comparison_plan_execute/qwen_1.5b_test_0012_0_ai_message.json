@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "## 计算结果\n计算结果为：1024 + 243 - 64 = 1203。",
+  "tool_calls": []
+}

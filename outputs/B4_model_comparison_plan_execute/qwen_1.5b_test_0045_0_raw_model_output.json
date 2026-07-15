@@ -1,0 +1,24 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Read data/data.txt\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"file_reader\", \"args\": {\"path\": \"data/data.txt\", \"max_chars\": 2000}}\n  ]\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Read data/data.txt",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "file_reader",
+        "args": {
+          "path": "data/data.txt",
+          "max_chars": 2000
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:45:19+08:00"
+}

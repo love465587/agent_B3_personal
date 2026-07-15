@@ -1,0 +1,23 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Calculate the expression: 25 * 4 + 36 / 6\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"calculator\", \"args\": {\"expression\": \"25 * 4 + 36 / 6\"}}\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Calculate the expression: 25 * 4 + 36 / 6",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "calculator",
+        "args": {
+          "expression": "25 * 4 + 36 / 6"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:38:15+08:00"
+}

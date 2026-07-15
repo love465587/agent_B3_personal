@@ -1,0 +1,45 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "```json\n{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"search_config_file\",\n      \"name\": \"local_file_search\",\n      \"args\": {\n        \"query\": \"config\",\n        \"root_dir\": \".\",\n        \"file_types\": [\"txt\", \"md\"],\n        \"top_k\": 1\n      }\n    },\n    {\n      \"id\": \"read_first_line\",\n      \"name\": \"file_reader\",\n      \"args\": {\n        \"path\": \"searched_config_file_path\",\n        \"max_chars\": -1\n      }\n    },\n    {\n      \"id\": \"calculate_file_size\",\n      \"name\": \"file_reader\",\n      \"args\": {\n        \"path\": \"searched_config_file_path\",\n        \"max_chars\": -1\n      }\n    }\n  ]\n}\n```",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "search_config_file",
+        "name": "local_file_search",
+        "args": {
+          "query": "config",
+          "root_dir": ".",
+          "file_types": [
+            "txt",
+            "md"
+          ],
+          "top_k": 1
+        }
+      },
+      {
+        "id": "read_first_line",
+        "name": "file_reader",
+        "args": {
+          "path": "searched_config_file_path",
+          "max_chars": -1
+        }
+      },
+      {
+        "id": "calculate_file_size",
+        "name": "file_reader",
+        "args": {
+          "path": "searched_config_file_path",
+          "max_chars": -1
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:19:45+08:00"
+}

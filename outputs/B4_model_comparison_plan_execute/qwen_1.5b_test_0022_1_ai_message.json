@@ -1,0 +1,26 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Local File Search for config\n2. Read the first file",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "local_file_search",
+      "args": {
+        "query": "config",
+        "root_dir": ".",
+        "file_types": [
+          "txt",
+          "md"
+        ],
+        "top_k": 1
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "file_reader",
+      "args": {
+        "path": "result_path"
+      }
+    }
+  ]
+}

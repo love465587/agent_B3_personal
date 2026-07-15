@@ -1,0 +1,14 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Read configs/model.yaml",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "configs/model.yaml",
+        "max_chars": 2000
+      }
+    }
+  ]
+}

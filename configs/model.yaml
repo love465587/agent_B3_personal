@@ -1,0 +1,38 @@
+# Qwen模型配置
+runtime:
+  default_model: qwen_4b
+  mock: false
+  agent_mode: plan_execute
+
+models:
+  qwen_4b:
+    description: "Qwen3.5-4B-Instruct"
+    family: "qwen"
+    size: "4B"
+    model_name_or_path: "/root/siton-tmp/assignment_B/Qwen3.5-4B"
+    tokenizer_name_or_path: "/root/siton-tmp/assignment_B/Qwen3.5-4B"
+    local_files_only: true
+    trust_remote_code: false
+    torch_dtype: bfloat16
+    device_map: auto
+    backend: transformers
+    capabilities: ["tool_calling", "reasoning", "chinese"]
+
+  qwen_1.5b:
+    description: "Qwen2.5-1.5B-Instruct"
+    family: "qwen"
+    size: "1.5B"
+    model_name_or_path: "/root/siton-tmp/assignment_B/Qwen2.5-1.5B-Instruct"
+    tokenizer_name_or_path: "/root/siton-tmp/assignment_B/Qwen2.5-1.5B-Instruct"
+    local_files_only: true
+    trust_remote_code: false
+    torch_dtype: bfloat16
+    device_map: auto
+    backend: transformers
+    capabilities: ["tool_calling", "reasoning", "chinese"]
+
+generation:
+  max_new_tokens: 2048
+  do_sample: false
+  temperature: 0.0
+  top_p: 1.0

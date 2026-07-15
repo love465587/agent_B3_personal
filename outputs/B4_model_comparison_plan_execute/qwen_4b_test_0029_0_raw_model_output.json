@@ -1,0 +1,32 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Read data.txt\\n2. Convert content to JSON format\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"file_reader\", \"args\": {\"path\": \"data.txt\", \"max_chars\": 2000}},\n    {\"id\": \"call_002\", \"name\": \"format_converter\", \"args\": {\"text\": \"content\", \"target_format\": \"json\"}}\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Read data.txt\n2. Convert content to JSON format",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "file_reader",
+        "args": {
+          "path": "data.txt",
+          "max_chars": 2000
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "format_converter",
+        "args": {
+          "text": "content",
+          "target_format": "json"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:26:53+08:00"
+}

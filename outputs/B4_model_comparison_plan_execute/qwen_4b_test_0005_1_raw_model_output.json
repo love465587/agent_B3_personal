@@ -1,0 +1,23 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Calculate 2 ** 10 using the calculator tool\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"calculator\", \"args\": {\"expression\": \"2 ** 10\"}}\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Calculate 2 ** 10 using the calculator tool",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "calculator",
+        "args": {
+          "expression": "2 ** 10"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:19:46+08:00"
+}

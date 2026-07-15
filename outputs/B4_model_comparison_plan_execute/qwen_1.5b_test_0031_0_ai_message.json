@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\\n1. Read sales_data.csv\\n2. Calculate total sales\\n3. Calculate average sales\\n4. Calculate maximum sales\\n5. Generate analysis report",
+  "tool_calls": []
+}

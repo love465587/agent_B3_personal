@@ -1,0 +1,21 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "project_structure_analyzer",
+      "args": {}
+    },
+    {
+      "id": "call_002",
+      "name": "module_identifier",
+      "args": {}
+    },
+    {
+      "id": "call_003",
+      "name": "document_generator",
+      "args": {}
+    }
+  ]
+}

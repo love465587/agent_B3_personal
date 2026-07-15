@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "以下是包含API的文档及其关键信息的摘要：\\n\\n1. 文档名称：[文档1](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n2. 文档名称：[文档2](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n3. 文档名称：[文档3](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n4. 文档名称：[文档4](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n5. 文档名称：[文档5](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...",
+  "tool_calls": []
+}

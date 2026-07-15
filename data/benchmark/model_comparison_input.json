@@ -1,0 +1,47 @@
+{
+  "description": "多模型工具调用能力对比测试",
+  "test_cases": [
+    {
+      "description": "简单工具调用 - 读取文件",
+      "expected_tool_count": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a tool-using agent. Use tools when needed."
+        },
+        {
+          "role": "user",
+          "content": "请读取 docs/agent_intro.txt 文件内容"
+        }
+      ]
+    },
+    {
+      "description": "多工具调用 - 文件读取 + 计算",
+      "expected_tool_count": 2,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a tool-using agent. Use tools when needed."
+        },
+        {
+          "role": "user",
+          "content": "请读取 docs/agent_intro.txt 文件内容，并计算 23 * 17 + 9 的结果"
+        }
+      ]
+    },
+    {
+      "description": "复杂工具调用 - 搜索 + 分析",
+      "expected_tool_count": 2,
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a tool-using agent. Use tools when needed."
+        },
+        {
+          "role": "user",
+          "content": "请在 docs 目录中搜索 'agent' 相关文件，然后分析找到的文件内容"
+        }
+      ]
+    }
+  ]
+}

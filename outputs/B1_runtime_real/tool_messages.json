@@ -1,0 +1,23 @@
+[
+  {
+    "role": "tool",
+    "tool_call_id": "call_001",
+    "name": "file_reader",
+    "content": "{\"skill_name\":\"file_reader\",\"status\":\"success\",\"input\":{\"path\":\"docs/agent_intro.txt\",\"max_chars\":2000},\"output\":{\"content\":\"Agent智能体系统简介\\n\\nAgent是AI系统，它通过以下方式工作：\\n1. 接收用户目标\\n2. 拆解任务为可执行的步骤\\n3. 调用工具获取信息\\n4. 综合信息生成最终回答\\n\\nAgent系统由多个模块组成：\\n- Runtime (B1): 控制整个Agent的运行流程\\n- LLM (B4): 负责决策和生成回答\\n- Tools (B2/B3): 提供各种工具函数\\n- Memory (B5): 存储和检索历史信息\\n\\n                \\\"success_rate\\\": r.success_rate,\\n- calculator: 计算数学表达式\\n- file_reader: 读取本地文件\\n- local_file_search: 搜索文件\\n- table_analyzer: 分析表格数据\\n- format_converter: 格式转换\\n\",\"num_chars\":377,\"source\":\"docs/agent_intro.txt\",\"truncated\":false},\"error\":null,\"latency_ms\":2.383}",
+    "status": "success"
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_001",
+    "name": "calculator",
+    "content": "{\"skill_name\":\"calculator\",\"status\":\"success\",\"input\":{\"expression\":\"56*29+81\"},\"output\":{\"result\":1705},\"error\":null,\"latency_ms\":0.994}",
+    "status": "success"
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_001",
+    "name": "local_file_search",
+    "content": "{\"skill_name\":\"local_file_search\",\"status\":\"error\",\"input\":{\"query\":\"检索演示 工具编排\",\"directory\":\"docs\",\"max_results\":10},\"output\":null,\"error\":{\"error_code\":\"SYSTEM_INTERNAL_ERROR\",\"message\":\"local_file_search() got an unexpected keyword argument 'directory'\",\"details\":{},\"cause\":{\"type\":\"TypeError\",\"message\":\"local_file_search() got an unexpected keyword argument 'directory'\"}},\"latency_ms\":0.816}",
+    "status": "error"
+  }
+]

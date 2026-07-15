@@ -1,0 +1,32 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "find_yaml_files",
+      "name": "local_file_search",
+      "args": {
+        "query": "*.yaml",
+        "root_dir": "./config/",
+        "file_types": [
+          "yaml"
+        ],
+        "top_k": 5
+      }
+    },
+    {
+      "id": "compare_yaml_files",
+      "name": "file_diff",
+      "args": {
+        "files": [
+          {
+            "path": "config/file1.yaml"
+          },
+          {
+            "path": "config/file2.yaml"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "```json\n{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"call_001\",\n      \"name\": \"table_analyzer\",\n      \"args\": {\n        \"path\": \"sales.csv\",\n        \"max_rows_preview\": 5,\n        \"describe\": true\n      }\n    }\n  ]\n}\n```",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "table_analyzer",
+        "args": {
+          "path": "sales.csv",
+          "max_rows_preview": 5,
+          "describe": true
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:19:54+08:00"
+}

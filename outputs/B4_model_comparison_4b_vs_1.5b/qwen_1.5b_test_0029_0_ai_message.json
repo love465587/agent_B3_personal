@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "{\"key\":\"value\"}",
+  "tool_calls": []
+}

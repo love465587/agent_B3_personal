@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\"content\":\"您请求读取的文件路径未提供。请指定文件路径（相对于数据根目录），例如 'data/file.txt' 或 'docs/intro.md'，以便我为您读取。\",\"tool_calls\":[]}\n",
+  "parsed_candidate": {
+    "content": "您请求读取的文件路径未提供。请指定文件路径（相对于数据根目录），例如 'data/file.txt' 或 'docs/intro.md'，以便我为您读取。",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:16:55+08:00"
+}

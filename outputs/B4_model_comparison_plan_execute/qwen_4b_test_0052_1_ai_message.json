@@ -1,0 +1,14 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Read the file (assuming a common default path or asking for clarification)",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "README.md",
+        "max_chars": 2000
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Perform a local file search for documents related to React.\\n2. Read the first document found.\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"React\", \"root_dir\": \"./data\", \"file_types\": [\"md\", \"txt\"], \"top_k\": 1}},\n    {\"id\": \"call_002\", \"name\": \"file_reader\", \"args\": {\"path\": \"result_path\", \"max_chars\": 2000}}\n  }\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\\n1. Perform a local file search for documents related to React.\\n2. Read the first document found.",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:44:32+08:00"
+}

@@ -1,0 +1,17 @@
+{
+  "skill_name": "file_reader",
+  "status": "error",
+  "input": {
+    "path": "docs/missing.txt",
+    "max_chars": 2000
+  },
+  "output": null,
+  "error": {
+    "error_code": "FILE_NOT_FOUND",
+    "message": "file not found: docs/missing.txt",
+    "details": {
+      "file_path": "docs/missing.txt"
+    }
+  },
+  "latency_ms": 0.157
+}

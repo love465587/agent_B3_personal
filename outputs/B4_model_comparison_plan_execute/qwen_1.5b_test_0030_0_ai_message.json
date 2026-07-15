@@ -1,0 +1,28 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Read data file\n2. Perform statistical analysis on the data\n3. Generate report based on the analysis",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "data.csv",
+        "max_chars": 2000
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "statistical_analysis",
+      "args": {
+        "data": "read_data"
+      }
+    },
+    {
+      "id": "call_003",
+      "name": "report_generator",
+      "args": {
+        "analysis_results": "statistical_analysis_result"
+      }
+    }
+  ]
+}

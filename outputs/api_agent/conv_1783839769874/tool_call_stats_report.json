@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-07-12T15:01:57+08:00",
+  "global_total_calls": 3,
+  "global_success": 3,
+  "global_failed": 0,
+  "global_fail_rate_pct": 0.0,
+  "tool_detail": {
+    "file_reader": {
+      "total_calls": 3,
+      "success": 0,
+      "failed": 0,
+      "fail_rate_pct": 0.0,
+      "avg_latency_ms": 0.243
+    }
+  }
+}

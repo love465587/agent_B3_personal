@@ -1,0 +1,29 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "analyze_project_structure",
+      "name": "table_analyzer",
+      "args": {
+        "path": "./project_structure.csv"
+      }
+    },
+    {
+      "id": "read_main_modules",
+      "name": "file_reader",
+      "args": {
+        "path": "./main_modules.txt",
+        "max_chars": 500
+      }
+    },
+    {
+      "id": "generate_project_documentation",
+      "name": "format_converter",
+      "args": {
+        "text": "Generated project documentation here.",
+        "target_format": "markdown"
+      }
+    }
+  ]
+}

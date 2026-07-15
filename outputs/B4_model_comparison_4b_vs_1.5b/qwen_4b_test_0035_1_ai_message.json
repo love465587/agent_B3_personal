@@ -1,0 +1,34 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "config/parameters.txt",
+        "max_chars": 5000
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "local_file_search",
+      "args": {
+        "query": "execution plan",
+        "root_dir": "docs",
+        "file_types": [
+          ".txt",
+          ".md"
+        ],
+        "top_k": 5
+      }
+    },
+    {
+      "id": "call_003",
+      "name": "calculator",
+      "args": {
+        "expression": "100 * 25 + 50"
+      }
+    }
+  ]
+}

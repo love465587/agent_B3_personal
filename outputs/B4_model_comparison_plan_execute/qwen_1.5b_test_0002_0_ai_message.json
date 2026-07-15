@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "## 计算结果\n最终答案是：\n(45 * 32) / 16 + 8 = 97",
+  "tool_calls": []
+}

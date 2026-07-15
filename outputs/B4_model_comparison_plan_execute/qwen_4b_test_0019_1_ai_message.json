@@ -1,0 +1,14 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Read logs/agent.log",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "logs/agent.log",
+        "max_chars": 2000
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Search all .yaml files for any matching patterns.\\n2. Compare the contents of each found YAML file.\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"*.yaml\", \"root_dir\": \".\", \"file_types\": [\"yaml\"]}},\n    {\"id\": \"call_002\", \"name\": \"file_comparer\", \"args\": {\"files\": [{\"filename\": \"search_result_001.yaml\"}, {\"filename\": \"search_result_002.yaml\"}]}}\n  }\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\\n1. Search all .yaml files for any matching patterns.\\n2. Compare the contents of each found YAML file.",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:43:08+08:00"
+}

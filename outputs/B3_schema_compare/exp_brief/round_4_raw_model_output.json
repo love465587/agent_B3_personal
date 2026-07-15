@@ -1,0 +1,28 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\"content\": \"\", \"tool_calls\": [{\"name\": \"calculator\", \"args\": {\"expression\": \"123*45+9\"}}, {\"name\": \"file_reader\", \"args\": {\"file_path\": \"docs/agent_intro.txt\"}}]}\n",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "name": "calculator",
+        "args": {
+          "expression": "123*45+9"
+        }
+      },
+      {
+        "name": "file_reader",
+        "args": {
+          "file_path": "docs/agent_intro.txt"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T15:59:47+08:00"
+}

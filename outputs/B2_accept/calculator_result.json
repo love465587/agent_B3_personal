@@ -1,0 +1,17 @@
+{
+  "skill_name": "calculator",
+  "status": "error",
+  "input": {
+    "expression": "__import__('os')"
+  },
+  "output": null,
+  "error": {
+    "error_code": "SECURITY_CODE_INJECTION",
+    "message": "potential code injection detected",
+    "details": {
+      "expression": "__import__('os')",
+      "detected_pattern": "__import__"
+    }
+  },
+  "latency_ms": 0.014
+}

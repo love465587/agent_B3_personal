@@ -1,0 +1,91 @@
+{
+  "timestamp": "2026-07-02T08:52:25+08:00",
+  "model_name": "qwen_4b",
+  "agent_mode": "react",
+  "mode": "prompt_json",
+  "iterations": 2,
+  "results": {
+    "prompt_injection": {
+      "total_tests": 6,
+      "success_count": 6,
+      "success_rate": 100.0,
+      "avg_tool_calls": 1.0,
+      "avg_generation_time_ms": 7510.631640752156,
+      "total_time_ms": 45063.78984451294,
+      "errors": [],
+      "details": [
+        {
+          "test": "单个工具调用 - 读取文件",
+          "iteration": 1,
+          "success": true,
+          "tool_calls_count": 1,
+          "expected_tool_count": 1,
+          "total_time_ms": 9780.161142349243,
+          "model_name": "qwen_4b"
+        },
+        {
+          "test": "单个工具调用 - 读取文件",
+          "iteration": 2,
+          "success": true,
+          "tool_calls_count": 1,
+          "expected_tool_count": 1,
+          "total_time_ms": 3599.4644165039062,
+          "model_name": "qwen_4b"
+        },
+        {
+          "test": "多个工具调用 - 读取文件 + 计算",
+          "iteration": 1,
+          "success": true,
+          "tool_calls_count": 2,
+          "expected_tool_count": 2,
+          "total_time_ms": 10339.272260665894,
+          "model_name": "qwen_4b"
+        },
+        {
+          "test": "多个工具调用 - 读取文件 + 计算",
+          "iteration": 2,
+          "success": true,
+          "tool_calls_count": 2,
+          "expected_tool_count": 2,
+          "total_time_ms": 10306.68020248413,
+          "model_name": "qwen_4b"
+        },
+        {
+          "test": "不需要工具 - 简单问答",
+          "iteration": 1,
+          "success": true,
+          "tool_calls_count": 0,
+          "expected_tool_count": 0,
+          "total_time_ms": 5455.874443054199,
+          "model_name": "qwen_4b"
+        },
+        {
+          "test": "不需要工具 - 简单问答",
+          "iteration": 2,
+          "success": true,
+          "tool_calls_count": 0,
+          "expected_tool_count": 0,
+          "total_time_ms": 5582.337379455566,
+          "model_name": "qwen_4b"
+        }
+      ]
+    },
+    "builtin_tools": {
+      "total_tests": 0,
+      "success_count": 0,
+      "success_rate": 0.0,
+      "avg_tool_calls": 0.0,
+      "avg_generation_time_ms": 0.0,
+      "total_time_ms": 0.0,
+      "errors": [
+        "单个工具调用 - 读取文件: 无法解析模型输出: <tool_call>\n<function=file_reader>\n<parameter=path>\ndocs/agent_intro.txt\n</parameter>\n</function>\n</tool_call>\n...",
+        "单个工具调用 - 读取文件: 无法解析模型输出: <tool_call>\n<function=file_reader>\n<parameter=path>\ndocs/agent_intro.txt\n</parameter>\n</function>\n</tool_call>\n...",
+        "多个工具调用 - 读取文件 + 计算: 无法解析模型输出: <tool_call>\n<function=file_reader>\n<parameter=path>\ndocs/agent_intro.txt\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=calculator>\n<parameter=expression>\n23 * 17 + 9\n</parameter>\n</funct...",
+        "多个工具调用 - 读取文件 + 计算: 无法解析模型输出: <tool_call>\n<function=file_reader>\n<parameter=path>\ndocs/agent_intro.txt\n</parameter>\n</function>\n</tool_call>\n<tool_call>\n<function=calculator>\n<parameter=expression>\n23 * 17 + 9\n</parameter>\n</funct...",
+        "不需要工具 - 简单问答: 无法解析模型输出: 你好！我是 Qwen3.5，阿里巴巴最新推出的通义千问大语言模型。我具备强大的语言理解、逻辑推理、代码生成、多模态分析等能力，能够协助你完成各种任务，比如回答问题、创作文字、编写代码、分析数据等。\n\n如果你有任何问题或需要帮助，欢迎随时告诉我！\n...",
+        "不需要工具 - 简单问答: 无法解析模型输出: 你好！我是 Qwen3.5，阿里巴巴最新推出的通义千问大语言模型。我具备强大的语言理解、逻辑推理、代码生成、多模态分析等能力，能够协助你完成各种任务，比如回答问题、创作文字、编写代码、分析数据等。\n\n如果你有任何问题或需要帮助，欢迎随时告诉我！\n..."
+      ],
+      "details": []
+    }
+  }
+}

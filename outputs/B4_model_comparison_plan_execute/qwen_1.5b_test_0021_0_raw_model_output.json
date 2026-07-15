@@ -1,0 +1,31 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Read data/numbers.txt\\n2. Calculate sum of numbers\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"file_reader\", \"args\": {\"path\": \"data/numbers.txt\", \"max_chars\": 2000}},\n    {\"id\": \"call_002\", \"name\": \"calculator\", \"args\": {\"expression\": \"sum\"}}\n  ]\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Read data/numbers.txt\n2. Calculate sum of numbers",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "file_reader",
+        "args": {
+          "path": "data/numbers.txt",
+          "max_chars": 2000
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "calculator",
+        "args": {
+          "expression": "sum"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:42:11+08:00"
+}

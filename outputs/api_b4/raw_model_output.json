@@ -1,0 +1,24 @@
+{
+  "mode": "mock",
+  "agent_mode": "react",
+  "model_name": "mock_qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "mock",
+  "raw_text": "{\"content\": \"\", \"tool_calls\": [{\"id\": \"call_001\", \"name\": \"file_reader\", \"args\": {\"path\": \"docs/agent_intro.txt\", \"max_chars\": 2000}}]}",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "file_reader",
+        "args": {
+          "path": "docs/agent_intro.txt",
+          "max_chars": 2000
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-12T15:12:00+08:00"
+}

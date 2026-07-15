@@ -1,0 +1,14 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. 读取 docs/large_file.txt 的前 2000 字符",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "docs/large_file.txt",
+        "max_chars": 2000
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "code_executor",
+      "description": "Execute a Python code snippet in a restricted AST-whitelist sandbox. Supports arithmetic, data structures, loops, conditions. Forbidden: import, file IO, eval/exec, dunder access, function/class definitions. Execution is timeout-bounded.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "description": "The Python code snippet to execute"
+          },
+          "timeout_seconds": {
+            "type": "number",
+            "description": "Execution timeout in seconds (0.1-30, default 5)"
+          },
+          "max_output_chars": {
+            "type": "integer",
+            "description": "Maximum output characters (1-100000, default 10000)"
+          }
+        },
+        "required": [
+          "code"
+        ],
+        "additionalProperties": false
+      },
+      "x-returns": {
+        "type": "object",
+        "properties": {
+          "stdout": {
+            "type": "string",
+            "description": "Captured print output from the sandbox"
+          },
+          "result": {
+            "type": "object",
+            "description": "Value of the last bare expression (if any)"
+          },
+          "executed": {
+            "type": "boolean",
+            "description": "Whether the code executed successfully"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "file_reader_and_converter",
+      "description": "Composite skill: read a local txt/md file then convert its content to markdown or json. Workflow: file_reader -> format_converter.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Path to the source file, relative to data_root"
+          },
+          "target_format": {
+            "type": "string",
+            "description": "Target format: 'markdown' or 'json' (default markdown)"
+          },
+          "max_chars": {
+            "type": "integer",
+            "description": "Maximum characters to read from the file (default 2000)"
+          },
+          "output_filename": {
+            "type": "string",
+            "description": "Output filename (optional)"
+          }
+        },
+        "required": [
+          "path"
+        ],
+        "additionalProperties": false
+      },
+      "x-returns": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "Relative path of the source file"
+          },
+          "formatted_text": {
+            "type": "string",
+            "description": "Converted text"
+          },
+          "generated_file_path": {
+            "type": "string",
+            "description": "Path to the generated output file"
+          },
+          "steps": {
+            "type": "array",
+            "description": "Ordered list of executed sub-skills"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_and_summarize",
+      "description": "Composite skill: search local files by query then summarize results (pure-logic summary, no LLM). Workflow: local_file_search -> summarize.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The search query string"
+          },
+          "root_dir": {
+            "type": "string",
+            "description": "Directory to search in, relative to data_root (default docs)"
+          },
+          "top_k": {
+            "type": "integer",
+            "description": "Maximum number of results to return (default 5)"
+          },
+          "file_types": {
+            "type": "array",
+            "description": "Optional list of file extensions to filter"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "x-returns": {
+        "type": "object",
+        "properties": {
+          "total_matches": {
+            "type": "integer",
+            "description": "Total number of matching files"
+          },
+          "top_files": {
+            "type": "array",
+            "description": "Top-3 matching files with path and score"
+          },
+          "summary": {
+            "type": "string",
+            "description": "Merged snippets of all matches"
+          },
+          "avg_score": {
+            "type": "number",
+            "description": "Average relevance score of matches"
+          },
+          "steps": {
+            "type": "array",
+            "description": "Ordered list of executed sub-skills"
+          }
+        }
+      }
+    }
+  }
+]

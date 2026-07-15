@@ -1,0 +1,24 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"call_001\",\n      \"name\": \"file_reader\",\n      \"args\": {\n        \"path\": \"docs/agent_intro.txt\",\n        \"max_chars\": null\n      }\n    }\n  ]\n}\n",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "file_reader",
+        "args": {
+          "path": "docs/agent_intro.txt",
+          "max_chars": null
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:17:31+08:00"
+}

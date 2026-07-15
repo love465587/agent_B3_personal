@@ -1,0 +1,19 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "search_call",
+      "name": "local_file_search",
+      "args": {
+        "query": "config",
+        "root_dir": "./data/",
+        "file_types": [
+          "txt",
+          "md"
+        ],
+        "top_k": 1
+      }
+    }
+  ]
+}

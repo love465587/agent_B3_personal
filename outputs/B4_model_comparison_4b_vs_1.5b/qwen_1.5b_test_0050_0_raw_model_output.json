@@ -1,0 +1,31 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "```json\n{\n  \"content\": \"This is the result of reading 'docs/agent_intro.txt' and calculating its total.\",\n  \"tool_calls\": [\n    {\n      \"id\": \"file_reader\",\n      \"name\": \"file_reader\",\n      \"args\": {\n        \"path\": \"docs/agent_intro.txt\",\n        \"max_chars\": 2000\n      }\n    },\n    {\n      \"id\": \"calculator\",\n      \"name\": \"calculator\",\n      \"args\": {\n        \"expression\": \"sum(range(1, 20))\"\n      }\n    }\n  ]\n}\n```",
+  "parsed_candidate": {
+    "content": "This is the result of reading 'docs/agent_intro.txt' and calculating its total.",
+    "tool_calls": [
+      {
+        "id": "file_reader",
+        "name": "file_reader",
+        "args": {
+          "path": "docs/agent_intro.txt",
+          "max_chars": 2000
+        }
+      },
+      {
+        "id": "calculator",
+        "name": "calculator",
+        "args": {
+          "expression": "sum(range(1, 20))"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:23:30+08:00"
+}

@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"已完成数据文件的读取、统计和分析。\",\n  \"tool_calls\": []\n}",
+  "parsed_candidate": {
+    "content": "已完成数据文件的读取、统计和分析。",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:20:14+08:00"
+}

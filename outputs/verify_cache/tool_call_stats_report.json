@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-07-14T15:57:17+08:00",
+  "global_total_calls": 2,
+  "global_success": 0,
+  "global_failed": 2,
+  "global_fail_rate_pct": 100.0,
+  "tool_detail": {
+    "calculator": {
+      "total_calls": 2,
+      "success": 0,
+      "failed": 0,
+      "fail_rate_pct": 0.0,
+      "avg_latency_ms": 0.0
+    }
+  }
+}

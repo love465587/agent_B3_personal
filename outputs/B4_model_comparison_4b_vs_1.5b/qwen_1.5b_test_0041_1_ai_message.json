@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "This is a sample text that will be read.",
+  "tool_calls": []
+}

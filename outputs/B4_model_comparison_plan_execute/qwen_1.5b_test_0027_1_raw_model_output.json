@@ -1,0 +1,43 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Local File Search for CSV files.\\n2. Analyze CSV file contents.\\n3. Generate report based on analysis.\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"*.csv\", \"root_dir\": \"/data\", \"file_types\": [\"csv\"], \"top_k\": 5}},\n    {\"id\": \"call_002\", \"name\": \"table_analyzer\", \"args\": {\"path\": \"/data/searched_csv.csv\", \"max_rows_preview\": 10}},\n    {\"id\": \"call_003\", \"name\": \"report_generator\", \"args\": {\"analysis_data\": \"csv_analysis_report.json\"}}\n  ]\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Local File Search for CSV files.\n2. Analyze CSV file contents.\n3. Generate report based on analysis.",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "*.csv",
+          "root_dir": "/data",
+          "file_types": [
+            "csv"
+          ],
+          "top_k": 5
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "table_analyzer",
+        "args": {
+          "path": "/data/searched_csv.csv",
+          "max_rows_preview": 10
+        }
+      },
+      {
+        "id": "call_003",
+        "name": "report_generator",
+        "args": {
+          "analysis_data": "csv_analysis_report.json"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:43:03+08:00"
+}

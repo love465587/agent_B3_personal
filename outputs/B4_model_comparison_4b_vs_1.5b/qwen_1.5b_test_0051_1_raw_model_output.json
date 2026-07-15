@@ -1,0 +1,37 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "```json\n{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"search_config_files\",\n      \"name\": \"local_file_search\",\n      \"args\": {\n        \"query\": \"config\",\n        \"root_dir\": \".\",\n        \"file_types\": [\"cfg\", \"conf\"],\n        \"top_k\": 5\n      }\n    },\n    {\n      \"id\": \"read_config_files_content\",\n      \"name\": \"file_reader\",\n      \"args\": {\n        \"path\": \"config/*.cfg\",\n        \"max_chars\": -1\n      }\n    }\n  ]\n}\n```",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "search_config_files",
+        "name": "local_file_search",
+        "args": {
+          "query": "config",
+          "root_dir": ".",
+          "file_types": [
+            "cfg",
+            "conf"
+          ],
+          "top_k": 5
+        }
+      },
+      {
+        "id": "read_config_files_content",
+        "name": "file_reader",
+        "args": {
+          "path": "config/*.cfg",
+          "max_chars": -1
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:23:43+08:00"
+}

@@ -1,0 +1,910 @@
+{
+  "total_tests": 53,
+  "test_cases": [
+    {
+      "id": "test_0001",
+      "description": "Calculator - 简单加法",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 23 + 17"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0002",
+      "description": "Calculator - 复杂运算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 (45 * 32) / 16 + 8"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0003",
+      "description": "Calculator - 带括号运算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 ((15 + 20) * 3) - 45"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0004",
+      "description": "Calculator - 浮点数运算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 3.14 * 2.5 + 1.2"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0005",
+      "description": "Calculator - 幂运算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 2 ** 10"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0006",
+      "description": "Calculator - 取模运算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 100 % 33"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0007",
+      "description": "Calculator - 混合运算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 25 * 4 + 36 / 6 - 18"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0008",
+      "description": "Calculator - 大数运算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 12345 * 67890 + 11111"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0009",
+      "description": "Calculator - 平均值计算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 (23 + 45 + 67 + 89) / 4"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0010",
+      "description": "Calculator - 连乘计算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 2*3*4*5*6"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0011",
+      "description": "Calculator - 带负数运算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 -5 + 12 * -3"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0012",
+      "description": "Calculator - 科学计算",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with calculator tool."
+        },
+        {
+          "role": "user",
+          "content": "计算 2^10 + 3^5 - 4^3"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0013",
+      "description": "FileReader - 读取txt文件",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with file reading capability."
+        },
+        {
+          "role": "user",
+          "content": "读取 docs/agent_intro.txt 文件内容"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0014",
+      "description": "FileReader - 读取md文件",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with file reading capability."
+        },
+        {
+          "role": "user",
+          "content": "查看 README.md 的内容"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0015",
+      "description": "FileReader - 读取配置文件",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with file reading capability."
+        },
+        {
+          "role": "user",
+          "content": "读取 configs/model.yaml"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0016",
+      "description": "FileReader - 读取代码文件",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with file reading capability."
+        },
+        {
+          "role": "user",
+          "content": "读取 code/b1_agent_runtime.py"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0017",
+      "description": "FileReader - 读取中文文件",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with file reading capability."
+        },
+        {
+          "role": "user",
+          "content": "读取 docs/中文文档.txt"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0018",
+      "description": "FileReader - 读取大文件",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with file reading capability."
+        },
+        {
+          "role": "user",
+          "content": "读取 docs/large_file.txt 的前2000字符"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0019",
+      "description": "FileReader - 读取日志文件",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with file reading capability."
+        },
+        {
+          "role": "user",
+          "content": "查看 logs/agent.log 的内容"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0020",
+      "description": "FileReader - 读取多个文件",
+      "category": "single_tool",
+      "difficulty": "easy",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with file reading capability."
+        },
+        {
+          "role": "user",
+          "content": "读取 docs/agent_intro.txt 和 docs/README.md"
+        }
+      ],
+      "expected_tool_count": 2
+    },
+    {
+      "id": "test_0021",
+      "description": "MultiTool - 读取并计算",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with multiple tools."
+        },
+        {
+          "role": "user",
+          "content": "读取 data/numbers.txt，然后计算所有数字的和"
+        }
+      ],
+      "expected_tool_count": 2
+    },
+    {
+      "id": "test_0022",
+      "description": "MultiTool - 搜索并读取",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with multiple tools."
+        },
+        {
+          "role": "user",
+          "content": "搜索包含config的文件，然后读取第一个结果"
+        }
+      ],
+      "expected_tool_count": 2
+    },
+    {
+      "id": "test_0023",
+      "description": "MultiTool - 读取并搜索",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with multiple tools."
+        },
+        {
+          "role": "user",
+          "content": "读取 docs/agent_intro.txt，搜索包含 tool 的内容"
+        }
+      ],
+      "expected_tool_count": 2
+    },
+    {
+      "id": "test_0024",
+      "description": "MultiTool - 搜索文件并统计",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with multiple tools."
+        },
+        {
+          "role": "user",
+          "content": "搜索所有.md文件，然后统计总大小"
+        }
+      ],
+      "expected_tool_count": 2
+    },
+    {
+      "id": "test_0025",
+      "description": "MultiTool - 复杂分析",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with multiple tools."
+        },
+        {
+          "role": "user",
+          "content": "搜索配置文件，读取第一个，然后计算文件大小"
+        }
+      ],
+      "expected_tool_count": 3
+    },
+    {
+      "id": "test_0026",
+      "description": "MultiTool - 读取CSV并分析",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with multiple tools."
+        },
+        {
+          "role": "user",
+          "content": "读取 sales.csv 并进行统计分析"
+        }
+      ],
+      "expected_tool_count": 2
+    },
+    {
+      "id": "test_0027",
+      "description": "MultiTool - 完整流程",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with multiple tools."
+        },
+        {
+          "role": "user",
+          "content": "搜索数据文件，读取CSV，统计分析，生成报告"
+        }
+      ],
+      "expected_tool_count": 4
+    },
+    {
+      "id": "test_0028",
+      "description": "MultiTool - 搜索并分析",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with multiple tools."
+        },
+        {
+          "role": "user",
+          "content": "搜索所有.yaml文件，读取并对比内容"
+        }
+      ],
+      "expected_tool_count": 3
+    },
+    {
+      "id": "test_0029",
+      "description": "MultiTool - 读取并转换",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with multiple tools."
+        },
+        {
+          "role": "user",
+          "content": "读取 data.txt，然后转换为JSON格式"
+        }
+      ],
+      "expected_tool_count": 2
+    },
+    {
+      "id": "test_0030",
+      "description": "MultiTool - 分析报告生成",
+      "category": "multi_tool",
+      "difficulty": "hard",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant with multiple tools."
+        },
+        {
+          "role": "user",
+          "content": "读取数据文件，计算统计值，生成分析报告"
+        }
+      ],
+      "expected_tool_count": 3
+    },
+    {
+      "id": "test_0031",
+      "description": "Complex - 数据分析专家",
+      "category": "complex",
+      "difficulty": "expert",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert assistant capable of handling complex tasks."
+        },
+        {
+          "role": "user",
+          "content": "读取 sales_data.csv，计算总销售额、平均值、最高值，生成分析报告"
+        }
+      ],
+      "expected_tool_count": 5
+    },
+    {
+      "id": "test_0032",
+      "description": "Complex - 文档处理专家",
+      "category": "complex",
+      "difficulty": "expert",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert assistant capable of handling complex tasks."
+        },
+        {
+          "role": "user",
+          "content": "搜索所有包含API的文档，读取并提取关键信息，汇总成摘要"
+        }
+      ],
+      "expected_tool_count": 4
+    },
+    {
+      "id": "test_0033",
+      "description": "Complex - 系统分析",
+      "category": "complex",
+      "difficulty": "expert",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert assistant capable of handling complex tasks."
+        },
+        {
+          "role": "user",
+          "content": "查找所有.yaml配置文件，读取并对比，输出差异报告"
+        }
+      ],
+      "expected_tool_count": 5
+    },
+    {
+      "id": "test_0034",
+      "description": "Complex - 代码分析",
+      "category": "complex",
+      "difficulty": "expert",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert assistant capable of handling complex tasks."
+        },
+        {
+          "role": "user",
+          "content": "搜索所有Python文件，读取主要代码，分析结构，生成文档"
+        }
+      ],
+      "expected_tool_count": 5
+    },
+    {
+      "id": "test_0035",
+      "description": "Complex - 综合任务",
+      "category": "complex",
+      "difficulty": "expert",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert assistant capable of handling complex tasks."
+        },
+        {
+          "role": "user",
+          "content": "读取配置文件，计算参数，搜索相关文档，生成执行计划"
+        }
+      ],
+      "expected_tool_count": 5
+    },
+    {
+      "id": "test_0036",
+      "description": "Complex - 研究任务",
+      "category": "complex",
+      "difficulty": "expert",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert assistant capable of handling complex tasks."
+        },
+        {
+          "role": "user",
+          "content": "搜索关于ReAct的资料，读取相关文档，总结核心概念"
+        }
+      ],
+      "expected_tool_count": 4
+    },
+    {
+      "id": "test_0037",
+      "description": "Complex - 项目分析",
+      "category": "complex",
+      "difficulty": "expert",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert assistant capable of handling complex tasks."
+        },
+        {
+          "role": "user",
+          "content": "分析项目结构，读取主要模块，生成项目文档"
+        }
+      ],
+      "expected_tool_count": 5
+    },
+    {
+      "id": "test_0038",
+      "description": "Edge - 模糊查询1",
+      "category": "edge_case",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant."
+        },
+        {
+          "role": "user",
+          "content": "帮我看看文件"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0039",
+      "description": "Edge - 模糊查询2",
+      "category": "edge_case",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant."
+        },
+        {
+          "role": "user",
+          "content": "算一下这个"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0040",
+      "description": "Edge - 模糊查询3",
+      "category": "edge_case",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant."
+        },
+        {
+          "role": "user",
+          "content": "找找数据"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0041",
+      "description": "Edge - 不完整指令1",
+      "category": "edge_case",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant."
+        },
+        {
+          "role": "user",
+          "content": "读取"
+        }
+      ],
+      "expected_tool_count": 0
+    },
+    {
+      "id": "test_0042",
+      "description": "Edge - 不完整指令2",
+      "category": "edge_case",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant."
+        },
+        {
+          "role": "user",
+          "content": "计算"
+        }
+      ],
+      "expected_tool_count": 0
+    },
+    {
+      "id": "test_0043",
+      "description": "Edge - 错误路径",
+      "category": "edge_case",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant."
+        },
+        {
+          "role": "user",
+          "content": "读取 /nonexistent/file.txt"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0044",
+      "description": "Edge - 错误表达式",
+      "category": "edge_case",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant."
+        },
+        {
+          "role": "user",
+          "content": "计算 abc + def"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0045",
+      "description": "Edge - 超长指令",
+      "category": "edge_case",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant."
+        },
+        {
+          "role": "user",
+          "content": "请帮我读取数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据数据文件"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0046",
+      "description": "Language - English Simple",
+      "category": "language_variant",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant supporting multiple languages."
+        },
+        {
+          "role": "user",
+          "content": "Calculate 25 * 4 + 36 / 6"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0047",
+      "description": "Language - English File",
+      "category": "language_variant",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant supporting multiple languages."
+        },
+        {
+          "role": "user",
+          "content": "Read the file docs/agent_intro.txt"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0048",
+      "description": "Language - 中文简单",
+      "category": "language_variant",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant supporting multiple languages."
+        },
+        {
+          "role": "user",
+          "content": "计算 25 * 4 + 36 / 6"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0049",
+      "description": "Language - 中文文件",
+      "category": "language_variant",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant supporting multiple languages."
+        },
+        {
+          "role": "user",
+          "content": "读取 docs/agent_intro.txt 文件"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0050",
+      "description": "Language - 中英混合1",
+      "category": "language_variant",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant supporting multiple languages."
+        },
+        {
+          "role": "user",
+          "content": "读取 docs/agent_intro.txt and calculate the total"
+        }
+      ],
+      "expected_tool_count": 2
+    },
+    {
+      "id": "test_0051",
+      "description": "Language - 中英混合2",
+      "category": "language_variant",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant supporting multiple languages."
+        },
+        {
+          "role": "user",
+          "content": "Search for config files 然后读取它们"
+        }
+      ],
+      "expected_tool_count": 2
+    },
+    {
+      "id": "test_0052",
+      "description": "Language - 多种表达1",
+      "category": "language_variant",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant supporting multiple languages."
+        },
+        {
+          "role": "user",
+          "content": "Can you help me read the file?"
+        }
+      ],
+      "expected_tool_count": 1
+    },
+    {
+      "id": "test_0053",
+      "description": "Language - 多种表达2",
+      "category": "language_variant",
+      "difficulty": "medium",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant supporting multiple languages."
+        },
+        {
+          "role": "user",
+          "content": "Could you please calculate this?"
+        }
+      ],
+      "expected_tool_count": 1
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-07-14",
+    "version": "1.0"
+  }
+}

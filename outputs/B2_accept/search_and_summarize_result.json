@@ -1,0 +1,27 @@
+{
+  "skill_name": "search_and_summarize",
+  "status": "success",
+  "input": {
+    "query": "Agent",
+    "root_dir": "docs",
+    "top_k": 5
+  },
+  "output": {
+    "query": "Agent",
+    "total_matches": 1,
+    "top_files": [
+      {
+        "path": "docs/agent_intro.txt",
+        "score": 4
+      }
+    ],
+    "summary": "[docs/agent_intro.txt] Agent智能体系统简介  Agent是AI系统，它通过以下方式工作： 1. 接收用户目标 2. 拆解任务为可执行的步骤 3. 调用工具获取信息 4. 综合信息生成最终回答  Agent系统由多个模块组成： - Runtime (B1):...",
+    "avg_score": 4.0,
+    "steps": [
+      "local_file_search",
+      "summarize"
+    ]
+  },
+  "error": null,
+  "latency_ms": 0.894
+}

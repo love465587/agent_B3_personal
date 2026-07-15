@@ -1,0 +1,20 @@
+Agent智能体系统简介
+
+Agent是AI系统，它通过以下方式工作：
+1. 接收用户目标
+2. 拆解任务为可执行的步骤
+3. 调用工具获取信息
+4. 综合信息生成最终回答
+
+Agent系统由多个模块组成：
+- Runtime (B1): 控制整个Agent的运行流程
+- LLM (B4): 负责决策和生成回答
+- Tools (B2/B3): 提供各种工具函数
+- Memory (B5): 存储和检索历史信息
+
+                "success_rate": r.success_rate,
+- calculator: 计算数学表达式
+- file_reader: 读取本地文件
+- local_file_search: 搜索文件
+- table_analyzer: 分析表格数据
+- format_converter: 格式转换

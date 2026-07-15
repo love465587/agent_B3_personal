@@ -1,0 +1,36 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "```json\n{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"search_files\",\n      \"name\": \"local_file_search\",\n      \"args\": {\n        \"query\": \"*.yaml\",\n        \"root_dir\": \"./data/\",\n        \"file_types\": [\"yaml\"],\n        \"top_k\": 5\n      }\n    },\n    {\n      \"id\": \"compare_contents\",\n      \"name\": \"file_reader\",\n      \"args\": {\n        \"path\": \"./data/search_results.yaml\",\n        \"max_chars\": 1000\n      }\n    }\n  ]\n}\n```",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "search_files",
+        "name": "local_file_search",
+        "args": {
+          "query": "*.yaml",
+          "root_dir": "./data/",
+          "file_types": [
+            "yaml"
+          ],
+          "top_k": 5
+        }
+      },
+      {
+        "id": "compare_contents",
+        "name": "file_reader",
+        "args": {
+          "path": "./data/search_results.yaml",
+          "max_chars": 1000
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:20:10+08:00"
+}

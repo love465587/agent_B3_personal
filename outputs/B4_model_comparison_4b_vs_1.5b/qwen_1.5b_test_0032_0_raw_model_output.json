@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"以下是包含API的文档及其关键信息的摘要：\\n\\n1. 文档名称：[文档1](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n2. 文档名称：[文档2](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n3. 文档名称：[文档3](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n4. 文档名称：[文档4](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n5. 文档名称：[文档5](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\"\n\n6. 文档名称：[文档6](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n7. 文档名称：[文档7](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n8. 文档名称：[文档8](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\"\n\n9. 文档名称：[文档9](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\"\n\n10. 文档名称：[文档10](https://example.com/api-docs)\n    - API列表：\n      - API1: 描述、参数和返回值。\n      - API2: ...\n      - ...\"\n  \n总结：这些文档都包含了详细的API描述和使用方法。在实际应用中，请根据需要选择合适的API进行调用。\",\n  \"tool_calls\": []\n}",
+  "parsed_candidate": {
+    "content": "以下是包含API的文档及其关键信息的摘要：\\n\\n1. 文档名称：[文档1](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n2. 文档名称：[文档2](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n3. 文档名称：[文档3](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n4. 文档名称：[文档4](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...\n\n5. 文档名称：[文档5](https://example.com/api-docs)\n   - API列表：\n     - API1: 描述、参数和返回值。\n     - API2: ...\n     - ...",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:20:25+08:00"
+}

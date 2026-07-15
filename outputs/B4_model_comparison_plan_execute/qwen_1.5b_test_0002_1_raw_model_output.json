@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## 计算结果\\n最终答案是：\\n(45 * 32) / 16 + 8 = 97\",\n  \"tool_calls\": []\n}",
+  "parsed_candidate": {
+    "content": "## 计算结果\n最终答案是：\n(45 * 32) / 16 + 8 = 97",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:40:26+08:00"
+}

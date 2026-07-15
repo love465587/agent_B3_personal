@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "Calculator result: 121",
+  "tool_calls": []
+}

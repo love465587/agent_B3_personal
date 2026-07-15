@@ -1,0 +1,28 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Local file search for 'data'\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"local_file_search\", \"args\": {\"query\": \"data\", \"root_dir\": \"\", \"file_types\": [\"txt\"], \"top_k\": 5}}\n  ]\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Local file search for 'data'",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "local_file_search",
+        "args": {
+          "query": "data",
+          "root_dir": "",
+          "file_types": [
+            "txt"
+          ],
+          "top_k": 5
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:44:54+08:00"
+}

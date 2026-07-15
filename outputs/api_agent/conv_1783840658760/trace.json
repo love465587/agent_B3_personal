@@ -1,0 +1,30 @@
+{
+  "conversation_id": "conv_1783840658760",
+  "execution_mode": "integrated",
+  "status": "success",
+  "toolset": "basic_tools",
+  "max_turns": 3,
+  "tool_rounds_used": 0,
+  "llm_call_count": 1,
+  "turns": [
+    {
+      "turn_index": 1,
+      "ai_message": {
+        "role": "assistant",
+        "content": "2",
+        "tool_calls": []
+      },
+      "llm_status": "success",
+      "llm_error": null,
+      "tool_messages": [],
+      "latency_ms": 9128.243
+    }
+  ],
+  "final_answer_path": "final_answer.md",
+  "memory_save": {
+    "requested": "conversation",
+    "status": "success"
+  },
+  "warnings": [],
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Read docs/large_file.txt\n2. Return the first 2000 characters",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "file_reader",
+      "args": {
+        "path": "docs/large_file.txt",
+        "max_chars": 2000
+      }
+    },
+    {
+      "id": "call_002",
+      "name": "file_reader",
+      "args": {
+        "path": "docs/large_file.txt",
+        "max_chars": 2000
+      }
+    }
+  ]
+}

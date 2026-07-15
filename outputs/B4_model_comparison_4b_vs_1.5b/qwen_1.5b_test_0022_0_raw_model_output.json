@@ -1,0 +1,29 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"search_call\",\n      \"name\": \"local_file_search\",\n      \"args\": {\n        \"query\": \"config\",\n        \"root_dir\": \"./data/\",\n        \"file_types\": [\"txt\", \"md\"],\n        \"top_k\": 1\n      }\n    }\n  ]\n}",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "search_call",
+        "name": "local_file_search",
+        "args": {
+          "query": "config",
+          "root_dir": "./data/",
+          "file_types": [
+            "txt",
+            "md"
+          ],
+          "top_k": 1
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:19:15+08:00"
+}

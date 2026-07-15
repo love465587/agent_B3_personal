@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "Sure, I can help with that. Please provide me with the arithmetic expression you would like calculated.",
+  "parsed_candidate": {
+    "content": "Sure, I can help with that. Please provide me with the arithmetic expression you would like calculated.",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:45:58+08:00"
+}

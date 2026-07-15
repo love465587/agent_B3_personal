@@ -1,0 +1,2 @@
+{"timestamp": "2026-07-12T15:23:27+08:00", "conversation_id": "conv_1783841032157", "execution_mode": "integrated", "status": "success", "llm_mode": "mock", "tool_rounds_used": 1, "llm_call_count": 2, "elapsed_ms": 21624.732}
+{"timestamp": "2026-07-12T15:23:54+08:00", "conversation_id": "conv_1783841032157", "execution_mode": "integrated", "status": "success", "llm_mode": "prompt_json", "tool_rounds_used": 1, "llm_call_count": 2, "elapsed_ms": 15052.496}

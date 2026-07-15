@@ -1,0 +1,51 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "```json\n{\n  \"content\": \"\",\n  \"tool_calls\": [\n    {\n      \"id\": \"search_python_files\",\n      \"name\": \"local_file_search\",\n      \"args\": {\n        \"query\": \"main.py\",\n        \"root_dir\": \"./src/\",\n        \"file_types\": [\"py\"],\n        \"top_k\": 5\n      }\n    },\n    {\n      \"id\": \"read_main_code\",\n      \"name\": \"file_reader\",\n      \"args\": {\n        \"path\": \"src/main.py\",\n        \"max_chars\": -1\n      }\n    },\n    {\n      \"id\": \"analyze_structure\",\n      \"name\": \"table_analyzer\",\n      \"args\": {\n        \"path\": \"src/main.py\"\n      }\n    },\n    {\n      \"id\": \"generate_documentation\",\n      \"name\": \"format_converter\",\n      \"args\": {\n        \"text\": \"Generated documentation here.\",\n        \"target_format\": \"markdown\"\n      }\n    }\n  ]\n}\n```",
+  "parsed_candidate": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "search_python_files",
+        "name": "local_file_search",
+        "args": {
+          "query": "main.py",
+          "root_dir": "./src/",
+          "file_types": [
+            "py"
+          ],
+          "top_k": 5
+        }
+      },
+      {
+        "id": "read_main_code",
+        "name": "file_reader",
+        "args": {
+          "path": "src/main.py",
+          "max_chars": -1
+        }
+      },
+      {
+        "id": "analyze_structure",
+        "name": "table_analyzer",
+        "args": {
+          "path": "src/main.py"
+        }
+      },
+      {
+        "id": "generate_documentation",
+        "name": "format_converter",
+        "args": {
+          "text": "Generated documentation here.",
+          "target_format": "markdown"
+        }
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:21:05+08:00"
+}

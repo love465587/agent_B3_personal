@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_4b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. 读取当前目录下的文件列表，确定需要读取的文件\",\n  \"tool_calls\": []\n}\n",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. 读取当前目录下的文件列表，确定需要读取的文件",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:32:11+08:00"
+}

@@ -1,0 +1,19 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. Search for files containing '数据' (data) in the data directory",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "local_file_search",
+      "args": {
+        "query": "数据",
+        "root_dir": "",
+        "file_types": [
+          "txt",
+          "md"
+        ],
+        "top_k": 10
+      }
+    }
+  ]
+}

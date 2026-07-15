@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "12345 * 67890 + 11111 = 833334045",
+  "tool_calls": []
+}

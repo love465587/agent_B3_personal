@@ -1,0 +1,43 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Read configuration file\\n2. Calculate parameters\\n3. Search related documents\\n4. Generate execution plan\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"file_reader\", \"args\": {\"path\": \"config/config.txt\", \"max_chars\": 2000}},\n    {\"id\": \"call_002\", \"name\": \"calculator\", \"args\": {\"expression\": \"calculate(params)\"}} ,\n    {\"id\": \"call_003\", \"name\": \"search_document\", \"args\": {\"query\": \"related_documents\"}},\n    {\"id\": \"call_004\", \"name\": \"generate_plan\", \"args\": {}}\n  ]\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\n1. Read configuration file\n2. Calculate parameters\n3. Search related documents\n4. Generate execution plan",
+    "tool_calls": [
+      {
+        "id": "call_001",
+        "name": "file_reader",
+        "args": {
+          "path": "config/config.txt",
+          "max_chars": 2000
+        }
+      },
+      {
+        "id": "call_002",
+        "name": "calculator",
+        "args": {
+          "expression": "calculate(params)"
+        }
+      },
+      {
+        "id": "call_003",
+        "name": "search_document",
+        "args": {
+          "query": "related_documents"
+        }
+      },
+      {
+        "id": "call_004",
+        "name": "generate_plan",
+        "args": {}
+      }
+    ]
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:44:17+08:00"
+}

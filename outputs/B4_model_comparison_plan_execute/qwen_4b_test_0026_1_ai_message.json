@@ -1,0 +1,14 @@
+{
+  "role": "assistant",
+  "content": "## Execution Plan\n1. 读取 sales.csv 文件\n2. 对数据进行统计分析",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "name": "table_analyzer",
+      "args": {
+        "path": "sales.csv",
+        "describe": true
+      }
+    }
+  ]
+}

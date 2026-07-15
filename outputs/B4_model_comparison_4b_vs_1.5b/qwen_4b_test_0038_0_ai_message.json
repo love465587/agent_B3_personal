@@ -1,0 +1,5 @@
+{
+  "role": "assistant",
+  "content": "请提供文件路径或文件名称，以便我帮您查看。",
+  "tool_calls": []
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "role": "tool",
+    "tool_call_id": "call_001",
+    "name": "file_reader",
+    "content": "{\"skill_name\":\"file_reader\",\"status\":\"error\",\"input\":{\"path\":\"docs/not_exist_123456.txt\"},\"output\":null,\"error\":{\"error_code\":\"FILE_NOT_FOUND\",\"message\":\"file not found: docs/not_exist_123456.txt\",\"details\":{\"file_path\":\"docs/not_exist_123456.txt\"}},\"latency_ms\":1.68}",
+    "status": "error"
+  }
+]

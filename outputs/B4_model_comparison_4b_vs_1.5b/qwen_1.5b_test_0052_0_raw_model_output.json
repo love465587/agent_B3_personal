@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "react",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "Sure! I can help with that. Could you please provide me with the path to the file you want to read?",
+  "parsed_candidate": {
+    "content": "Sure! I can help with that. Could you please provide me with the path to the file you want to read?",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T11:23:48+08:00"
+}

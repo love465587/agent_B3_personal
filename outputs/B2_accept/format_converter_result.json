@@ -1,0 +1,21 @@
+{
+  "skill_name": "format_converter",
+  "status": "error",
+  "input": {
+    "text": "a: 1",
+    "target_format": "xml"
+  },
+  "output": null,
+  "error": {
+    "error_code": "CONVERT_UNSUPPORTED_FORMAT",
+    "message": "target_format must be one of ['markdown', 'json'], got 'xml'",
+    "details": {
+      "target_format": "xml",
+      "supported": [
+        "markdown",
+        "json"
+      ]
+    }
+  },
+  "latency_ms": 0.018
+}

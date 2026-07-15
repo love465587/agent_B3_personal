@@ -1,0 +1,15 @@
+{
+  "mode": "prompt_json",
+  "agent_mode": "plan_execute",
+  "model_name": "qwen_1.5b",
+  "tool_method": "prompt_injection",
+  "backend": "transformers",
+  "raw_text": "{\n  \"content\": \"## Execution Plan\\n1. Read sales_data.csv\\n2. Calculate total sales\\n3. Calculate average sales\\n4. Calculate maximum sales\\n5. Generate analysis report\",\n  \"tool_calls\": [\n    {\"id\": \"call_001\", \"name\": \"csv_reader\", \"args\": {\"filename\": \"sales_data.csv\", \"max_chars\": 2000}},\n    {\"id\": \"call_002\", \"name\": \"calculator\", \"args\": {\"expression\": \"total_sales = sum(sales)\"}},\n    {\"id\": \"call_003\", \"name\": \"calculator\", \"args\": {\"expression\": \"average_sales = total_sales / len(sales)\"}},\n    {\"id\": \"call_004\", \"name\": \"calculator\", \"args\": {\"expression\": \"maximum_sales = max(sales)\"}},\n    {\"id\": \"call_005\", \"name\": \"report_generator\", \"args\": {\"data\": {\"total_sales\": total_sales, \"average_sales\": average_sales, \"maximum_sales\": maximum_sales}}}\n  ]\n}",
+  "parsed_candidate": {
+    "content": "## Execution Plan\\n1. Read sales_data.csv\\n2. Calculate total sales\\n3. Calculate average sales\\n4. Calculate maximum sales\\n5. Generate analysis report",
+    "tool_calls": []
+  },
+  "status": "success",
+  "error": null,
+  "generated_at": "2026-07-14T12:43:32+08:00"
+}
