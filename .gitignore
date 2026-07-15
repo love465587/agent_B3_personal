@@ -6,3 +6,5 @@ models/*
 !models/.gitkeep
 /data/dataset_sample
 /models
+/data/dataset_sample
+/models
